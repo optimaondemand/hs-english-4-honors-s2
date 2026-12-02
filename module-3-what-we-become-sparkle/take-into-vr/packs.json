@@ -1,0 +1,2402 @@
+{
+ "module": "What We Become",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-transformation.html",
+   "week": 1,
+   "lesson": 1,
+   "folder": "Week 1/Lesson 1",
+   "title": "The Transformation",
+   "activities": [
+    {
+     "name": "Scene Map",
+     "folder": "Scene Map",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "sca",
+       "label": "What happens",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "scb",
+       "label": "What happens",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "scc",
+       "label": "What happens",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "scd",
+       "label": "What happens",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "sce",
+       "label": "What happens",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "scf",
+       "label": "What happens",
+       "credit": "Pictures: AI-generated illustrations."
+      }
+     ]
+    },
+    {
+     "name": "The First Cover",
+     "folder": "First",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The cover of the first book edition",
+       "artist": "Ottomar Starke",
+       "credit": "Public domain in the United States."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-a-man-at-work.html",
+   "week": 1,
+   "lesson": 2,
+   "folder": "Week 1/Lesson 2",
+   "title": "A Man at Work",
+   "activities": [
+    {
+     "name": "Gregor’s Account",
+     "folder": "Gregors",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What Gregor gives"
+      },
+      {
+       "type": "sign",
+       "label": "What the firm gives back"
+      },
+      {
+       "type": "moment",
+       "text": "Early trains, day after day",
+       "short": "Early"
+      },
+      {
+       "type": "moment",
+       "text": "Suspicion at the first slip",
+       "short": "Suspicion"
+      },
+      {
+       "type": "moment",
+       "text": "Five years without a sick day",
+       "short": "Five years"
+      },
+      {
+       "type": "moment",
+       "text": "A boss who talks down from his desk",
+       "short": "boss talks"
+      },
+      {
+       "type": "moment",
+       "text": "Money saved toward his parents’ debt",
+       "short": "Money"
+      },
+      {
+       "type": "moment",
+       "text": "A doctor who would call any illness laziness",
+       "short": "doctor"
+      },
+      {
+       "type": "moment",
+       "text": "Staying in a job he would leave",
+       "short": "Staying"
+      },
+      {
+       "type": "moment",
+       "text": "The chief clerk at his door, a little after seven",
+       "short": "chief"
+      }
+     ]
+    },
+    {
+     "name": "At the Door",
+     "folder": "Door",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The chief clerk"
+      },
+      {
+       "type": "sign",
+       "label": "His mother"
+      },
+      {
+       "type": "sign",
+       "label": "His father"
+      },
+      {
+       "type": "sign",
+       "label": "His sister"
+      },
+      {
+       "type": "moment",
+       "text": "Says the boss suspected something about money in Gregor’s care",
+       "short": "Says boss"
+      },
+      {
+       "type": "moment",
+       "text": "Says his sales have been poor and his position is not secure",
+       "short": "Says sales"
+      },
+      {
+       "type": "moment",
+       "text": "Says he thinks only of the business and stays in every evening",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Tells his sister to fetch the doctor at once",
+       "short": "Tells"
+      },
+      {
+       "type": "moment",
+       "text": "Knocks again and asks whether the chief clerk may come in",
+       "short": "Knocks"
+      },
+      {
+       "type": "moment",
+       "text": "Calls into the kitchen for a locksmith",
+       "short": "Calls"
+      },
+      {
+       "type": "moment",
+       "text": "Asks if he is unwell and whether he needs anything",
+       "short": "Asks if"
+      },
+      {
+       "type": "moment",
+       "text": "Whispers that the chief clerk is here",
+       "short": "Whispers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-who-made-gregor.html",
+   "week": 1,
+   "lesson": 4,
+   "folder": "Week 1/Lesson 4",
+   "title": "Who Made Gregor?",
+   "activities": [
+    {
+     "name": "Who made Gregor what he became?",
+     "folder": "made Gregor",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "r_self",
+       "label": "Gregor himself",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "r_firm",
+       "label": "The firm",
+       "caption": "the boss and the chief clerk",
+       "credit": "Pictures: AI-generated illustrations."
+      },
+      {
+       "type": "picture",
+       "img": "r_fam",
+       "label": "His family",
+       "credit": "Pictures: AI-generated illustrations."
+      }
+     ]
+    },
+    {
+     "name": "The Samsa Flat",
+     "folder": "Samsa Flat",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The sample table"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor pictures telling the boss what he really thinks, then does not. What does that best show?",
+       "short": "sample"
+      },
+      {
+       "type": "sign",
+       "label": "Gregor’s door"
+      },
+      {
+       "type": "moment",
+       "text": "The door is locked from the inside. What does that best show about Gregor?",
+       "short": "Gregors"
+      },
+      {
+       "type": "sign",
+       "label": "The family’s doors"
+      },
+      {
+       "type": "moment",
+       "text": "Through the doors the family worries over Gregor. When the door opens, the mother collapses and the father weeps. What does that contrast best show?",
+       "short": "familys"
+      },
+      {
+       "type": "sign",
+       "label": "The front hall"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor pleads with the chief clerk instead of explaining what has happened to his body. What does that choice best show?",
+       "short": "front hall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-care-and-its-limits.html",
+   "week": 2,
+   "lesson": 1,
+   "folder": "Week 2/Lesson 1",
+   "title": "Care and Its Limits",
+   "activities": [
+    {
+     "name": "How Care Narrows",
+     "folder": "How Care Narrows",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First morning"
+      },
+      {
+       "type": "sign",
+       "label": "Early weeks"
+      },
+      {
+       "type": "sign",
+       "label": "About a month in"
+      },
+      {
+       "type": "sign",
+       "label": "The sheet"
+      },
+      {
+       "type": "moment",
+       "text": "Spreads out many foods on old newspaper",
+       "short": "Spreads"
+      },
+      {
+       "type": "moment",
+       "text": "Shuts the door behind her at once",
+       "short": "Shuts door"
+      },
+      {
+       "type": "moment",
+       "text": "Finds him at the window and goes out again",
+       "short": "Finds him"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor spends hours carrying a sheet over the couch",
+       "short": "Gregor"
+      },
+      {
+       "type": "moment",
+       "text": "Turns the key as she leaves, so he can eat unseen",
+       "short": "Turns key"
+      },
+      {
+       "type": "moment",
+       "text": "Throws the window open as if short of air",
+       "short": "Throws"
+      },
+      {
+       "type": "moment",
+       "text": "Comes back at midday, more uneasy than before",
+       "short": "Comes back"
+      },
+      {
+       "type": "moment",
+       "text": "Leaves the sheet where it is",
+       "short": "Leaves"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor thinks he sees a look of gratitude",
+       "short": "Gregor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-clearing-the-room.html",
+   "week": 2,
+   "lesson": 2,
+   "folder": "Week 2/Lesson 2",
+   "title": "Clearing the Room",
+   "activities": [
+    {
+     "name": "What the Room Holds",
+     "folder": "Room Holds",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chest of drawers"
+      },
+      {
+       "type": "sign",
+       "label": "Bare walls"
+      },
+      {
+       "type": "sign",
+       "label": "Writing desk"
+      },
+      {
+       "type": "sign",
+       "label": "Framed picture"
+      },
+      {
+       "type": "moment",
+       "text": "Held the tools for his woodwork hobby",
+       "short": "Held tools"
+      },
+      {
+       "type": "moment",
+       "text": "Mother: it would look as if the family had given up hope",
+       "short": "Mother"
+      },
+      {
+       "type": "moment",
+       "text": "Where he did his homework, from his first school years on",
+       "short": "Where did"
+      },
+      {
+       "type": "moment",
+       "text": "A lady in furs, cut from a magazine and framed",
+       "short": "lady furs"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor decides he could do without it",
+       "short": "Gregor"
+      },
+      {
+       "type": "moment",
+       "text": "Grete wants everything out except the couch",
+       "short": "Grete"
+      },
+      {
+       "type": "moment",
+       "text": "Has worn a mark into the floor under it",
+       "short": "Has worn"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor clings to it and presses against the glass",
+       "short": "Gregor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-more-than-an-object.html",
+   "week": 2,
+   "lesson": 3,
+   "folder": "Week 2/Lesson 3",
+   "title": "More Than an Object",
+   "activities": [
+    {
+     "name": "Symbol and Motif",
+     "folder": "Symbol Motif",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Doors"
+      },
+      {
+       "type": "sign",
+       "label": "Windows"
+      },
+      {
+       "type": "sign",
+       "label": "Food"
+      },
+      {
+       "type": "moment",
+       "text": "Grete kicks the door closed behind her as she runs to her mother",
+       "short": "Grete"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor pushes a chair to the sill and leans on it",
+       "short": "Gregor"
+      },
+      {
+       "type": "moment",
+       "text": "The sweet milk he used to love turns him away",
+       "short": "sweet milk"
+      },
+      {
+       "type": "moment",
+       "text": "Both parents wait outside while Grete tidies",
+       "short": "Both"
+      },
+      {
+       "type": "moment",
+       "text": "Grete throws the window open the moment she is in",
+       "short": "Grete"
+      },
+      {
+       "type": "moment",
+       "text": "Grete tests his taste with a spread of food on old newspaper",
+       "short": "Grete"
+      },
+      {
+       "type": "moment",
+       "text": "A door of his room opens a crack in the evening and closes again",
+       "short": "door room"
+      },
+      {
+       "type": "moment",
+       "text": "He can no longer make out the hospital across the street",
+       "short": "can no"
+      },
+      {
+       "type": "moment",
+       "text": "Grete lifts away the untouched dish with a rag",
+       "short": "Grete"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-apple.html",
+   "week": 2,
+   "lesson": 4,
+   "folder": "Week 2/Lesson 4",
+   "title": "The Apple",
+   "activities": [
+    {
+     "name": "The Samsa Flat",
+     "folder": "Samsa Flat",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The key in the door"
+      },
+      {
+       "type": "moment",
+       "text": "Grete turns the key twice on the first morning. What does that best show about how the two of them get along?",
+       "short": "key door"
+      },
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "moment",
+       "text": "Grete rushes to the window the moment she is in the room. Gregor pushes a chair to the sill and leans there. What does the window mean to each of them?",
+       "short": "window"
+      },
+      {
+       "type": "sign",
+       "label": "The picture"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor spreads himself over the picture, and his mother sees him and collapses. What does that sequence show?",
+       "short": "picture"
+      },
+      {
+       "type": "sign",
+       "label": "The front door"
+      },
+      {
+       "type": "moment",
+       "text": "Grete tells her father only that her mother fainted and that Gregor got out. He answers that it is just what he expected. What does that show?",
+       "short": "front door"
+      },
+      {
+       "type": "sign",
+       "label": "The dining table"
+      },
+      {
+       "type": "moment",
+       "text": "The apples come from the family's own fruit bowl. What does that best show?",
+       "short": "dining"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-music.html",
+   "week": 3,
+   "lesson": 1,
+   "folder": "Week 3/Lesson 1",
+   "title": "The Music",
+   "activities": [
+    {
+     "name": "The Living Room",
+     "folder": "Living",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The lodgers by the window"
+      },
+      {
+       "type": "sign",
+       "label": "The parents beside Grete"
+      },
+      {
+       "type": "sign",
+       "label": "Gregor at the doorway"
+      },
+      {
+       "type": "moment",
+       "text": "Drift to the window and smoke",
+       "short": "Drift"
+      },
+      {
+       "type": "moment",
+       "text": "Stay on their feet or out of the way",
+       "short": "Stay their"
+      },
+      {
+       "type": "moment",
+       "text": "Crawl forward, hoping to meet her eyes",
+       "short": "Crawl"
+      },
+      {
+       "type": "moment",
+       "text": "Watch the player’s hands",
+       "short": "Watch"
+      },
+      {
+       "type": "moment",
+       "text": "Ask whether he is an animal",
+       "short": "Ask"
+      },
+      {
+       "type": "moment",
+       "text": "Notice him and call out",
+       "short": "Notice him"
+      },
+      {
+       "type": "moment",
+       "text": "Fail to see him come forward",
+       "short": "Fail see"
+      },
+      {
+       "type": "moment",
+       "text": "Picture her beside him, there by choice",
+       "short": "Picture"
+      },
+      {
+       "type": "moment",
+       "text": "Put up with it out of politeness",
+       "short": "Put"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-lodgers.html",
+   "week": 3,
+   "lesson": 2,
+   "folder": "Week 3/Lesson 2",
+   "title": "The Lodgers",
+   "activities": [
+    {
+     "name": "Who Sits Where",
+     "folder": "Sits Where",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The living-room table"
+      },
+      {
+       "type": "sign",
+       "label": "The edges of the room"
+      },
+      {
+       "type": "sign",
+       "label": "The kitchen"
+      },
+      {
+       "type": "sign",
+       "label": "Gregor’s room"
+      },
+      {
+       "type": "moment",
+       "text": "Three lodgers, napkins unfolded",
+       "short": "Three"
+      },
+      {
+       "type": "moment",
+       "text": "The Samsas, eating their own meal",
+       "short": "Samsas"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor, looking through a crack in the door",
+       "short": "Gregor"
+      },
+      {
+       "type": "moment",
+       "text": "The spare furniture and the kitchen bins",
+       "short": "spare"
+      },
+      {
+       "type": "moment",
+       "text": "Mr. Samsa, once the music starts",
+       "short": "Mr Samsa"
+      },
+      {
+       "type": "moment",
+       "text": "Mrs. Samsa, offered a chair by a lodger",
+       "short": "Mrs Samsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-sacrifice-or-erasure.html",
+   "week": 3,
+   "lesson": 4,
+   "folder": "Week 3/Lesson 4",
+   "title": "Sacrifice or Erasure?",
+   "activities": [
+    {
+     "name": "Gift or Loss?",
+     "folder": "Gift Loss",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A gift self-sacrifice"
+      },
+      {
+       "type": "sign",
+       "label": "A loss self-erasure"
+      },
+      {
+       "type": "moment",
+       "text": "Grete says the family must stop believing the creature is Gregor",
+       "short": "Grete says"
+      },
+      {
+       "type": "moment",
+       "text": "The father cuts the charwoman off when she starts to tell how the body was removed",
+       "short": "father"
+      },
+      {
+       "type": "moment",
+       "text": "His last thoughts of his family are tender",
+       "short": "last"
+      },
+      {
+       "type": "moment",
+       "text": "He comes to agree, more firmly than Grete does, that he should be gone",
+       "short": "comes"
+      },
+      {
+       "type": "moment",
+       "text": "The charwoman shoves his body across the floor with her broom",
+       "short": "charwoman"
+      },
+      {
+       "type": "moment",
+       "text": "He pictures telling Grete his plan to pay for her music studies",
+       "short": "pictures"
+      }
+     ]
+    },
+    {
+     "name": "The Samsa Flat",
+     "folder": "Samsa Flat",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The living-room table"
+      },
+      {
+       "type": "moment",
+       "text": "Grete says that a real Gregor would have gone away on his own. What does that argument do for the family?",
+       "short": "livingroom"
+      },
+      {
+       "type": "sign",
+       "label": "Gregor’s door"
+      },
+      {
+       "type": "moment",
+       "text": "As soon as Gregor is back in his room, the door is locked and Grete calls out to her parents. What does her call show she feels?",
+       "short": "Gregors"
+      },
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "moment",
+       "text": "The narration notes the fresh, warm air at the open window. What does the weather do in this scene?",
+       "short": "window"
+      },
+      {
+       "type": "sign",
+       "label": "The front hall"
+      },
+      {
+       "type": "moment",
+       "text": "When Gregor dies, the narration leaves his mind and follows the family out of the flat. What does that last move do?",
+       "short": "front hall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-miss-brill.html",
+   "week": 4,
+   "lesson": 1,
+   "folder": "Week 4/Lesson 1",
+   "title": "Miss Brill",
+   "activities": [
+    {
+     "name": "The Gardens, From Her Seat",
+     "folder": "Gardens Seat",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The rotunda",
+       "short": "rotunda"
+      },
+      {
+       "type": "moment",
+       "text": "The walk in front of the flower-beds",
+       "short": "walk front"
+      },
+      {
+       "type": "moment",
+       "text": "Her bench",
+       "short": "bench"
+      },
+      {
+       "type": "moment",
+       "text": "The railings",
+       "short": "railings"
+      },
+      {
+       "type": "moment",
+       "text": "The bandsmen, blowing out their cheeks",
+       "short": "bandsmen"
+      },
+      {
+       "type": "moment",
+       "text": "The old beggar with his tray",
+       "short": "old beggar"
+      },
+      {
+       "type": "moment",
+       "text": "The old man in a velvet coat and the big old woman",
+       "short": "old man"
+      },
+      {
+       "type": "moment",
+       "text": "The couples and groups, stopping to talk",
+       "short": "couples"
+      },
+      {
+       "type": "moment",
+       "text": "The ermine toque and the gentleman in grey",
+       "short": "ermine"
+      },
+      {
+       "type": "moment",
+       "text": "The little children, swooping and laughing",
+       "short": "little"
+      },
+      {
+       "type": "moment",
+       "text": "The boy and girl who come near the end",
+       "short": "boy girl"
+      }
+     ]
+    },
+    {
+     "name": "What She Believes, What the Scene Shows",
+     "folder": "Believes Scene",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "She believes"
+      },
+      {
+       "type": "sign",
+       "label": "The scene shows"
+      },
+      {
+       "type": "moment",
+       "text": "The fur is a dear little thing that comes back to life.",
+       "short": "fur dear"
+      },
+      {
+       "type": "moment",
+       "text": "The other people on the benches are odd and silent, as if they came from cupboards.",
+       "short": "other"
+      },
+      {
+       "type": "moment",
+       "text": "The woman in the ermine toque is someone else’s sad little scene, nothing to do with her.",
+       "short": "woman"
+      },
+      {
+       "type": "moment",
+       "text": "She has a part, and someone would notice if she were not there.",
+       "short": "has part"
+      },
+      {
+       "type": "moment",
+       "text": "A woman in a shabby ermine toque who, turned away by a gentleman, “smiled more brightly than ever.”",
+       "short": "woman"
+      },
+      {
+       "type": "moment",
+       "text": "A worn piece whose nose “wasn’t at all firm,” kept in a box and brushed for the occasion.",
+       "short": "worn piece"
+      },
+      {
+       "type": "moment",
+       "text": "Two strangers who see an old woman in a funny fur and ask who wants her there.",
+       "short": "Two"
+      },
+      {
+       "type": "moment",
+       "text": "A woman who sits as silent as they do, and who goes home to “her room like a cupboard.”",
+       "short": "woman sits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-araby.html",
+   "week": 4,
+   "lesson": 2,
+   "folder": "Week 4/Lesson 2",
+   "title": "Araby",
+   "activities": [
+    {
+     "name": "Imagined and Shown",
+     "folder": "Imagined Shown",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A big hall, mostly dark, with the stalls closed",
+       "short": "big hall"
+      },
+      {
+       "type": "moment",
+       "text": "Shop-boys, street-singers and drunken men busy with their own business",
+       "short": "Shopboys"
+      },
+      {
+       "type": "moment",
+       "text": "A neighbor who says a few words and turns a bracelet",
+       "short": "neighbor"
+      },
+      {
+       "type": "moment",
+       "text": "I imagined that I bore my chalice safely through a throng of foes",
+       "short": "I imagined"
+      },
+      {
+       "type": "moment",
+       "text": "my body was like a harp and her words and gestures were like fingers running upon the wires",
+       "short": "my body"
+      },
+      {
+       "type": "moment",
+       "text": "The syllables of the word Araby… cast an Eastern enchantment over me",
+       "short": "syllables"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-alone-in-a-crowd.html",
+   "week": 4,
+   "lesson": 3,
+   "folder": "Week 4/Lesson 3",
+   "title": "Alone in a Crowd",
+   "activities": [
+    {
+     "name": "Participial Phrases",
+     "folder": "Participial",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sight"
+      },
+      {
+       "type": "sign",
+       "label": "Sound"
+      },
+      {
+       "type": "sign",
+       "label": "Touch"
+      },
+      {
+       "type": "sign",
+       "label": "Smell"
+      },
+      {
+       "type": "moment",
+       "text": "the blue sky powdered with gold",
+       "short": "blue sky"
+      },
+      {
+       "type": "moment",
+       "text": "the nasal chanting of street-singers",
+       "short": "nasal"
+      },
+      {
+       "type": "moment",
+       "text": "The cold air stung us",
+       "short": "cold air"
+      },
+      {
+       "type": "moment",
+       "text": "odorous stables",
+       "short": "odorous"
+      },
+      {
+       "type": "moment",
+       "text": "the white curve of her neck",
+       "short": "white"
+      },
+      {
+       "type": "moment",
+       "text": "the shrill litanies of shop-boys",
+       "short": "shrill"
+      },
+      {
+       "type": "moment",
+       "text": "leaning my forehead against the cool glass",
+       "short": "leaning my"
+      },
+      {
+       "type": "moment",
+       "text": "Air, musty from having been long enclosed",
+       "short": "Air musty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-alone-together.html",
+   "week": 4,
+   "lesson": 4,
+   "folder": "Week 4/Lesson 4",
+   "title": "Alone Together",
+   "activities": [
+    {
+     "name": "What Reaches Each One",
+     "folder": "Reaches Each",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Gregor behind a shut door",
+       "short": "Gregor"
+      },
+      {
+       "type": "moment",
+       "text": "Miss Brill on a bench in a crowd",
+       "short": "Miss Brill"
+      },
+      {
+       "type": "moment",
+       "text": "The boy in a hall of shut stalls",
+       "short": "boy hall"
+      },
+      {
+       "type": "moment",
+       "text": "He listens at his door to the family talking in the next room",
+       "short": "listens"
+      },
+      {
+       "type": "moment",
+       "text": "She overhears two strangers mocking her and her fur",
+       "short": "overhears"
+      },
+      {
+       "type": "moment",
+       "text": "His uncle forgets to give him the money for the bazaar",
+       "short": "uncle"
+      },
+      {
+       "type": "moment",
+       "text": "His sister says the family must stop believing the creature is him",
+       "short": "sister"
+      },
+      {
+       "type": "moment",
+       "text": "A stall-keeper’s tone tells him she speaks only out of duty",
+       "short": "stallkeepe"
+      },
+      {
+       "type": "moment",
+       "text": "The two old people beside her say nothing to her",
+       "short": "two old"
+      }
+     ]
+    },
+    {
+     "name": "The Bazaar at Closing Time",
+     "folder": "Bazaar Closing",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The turnstile"
+      },
+      {
+       "type": "moment",
+       "text": "The boy says the quiet is like that of a church after a service. What does the comparison tell you about the hall?",
+       "short": "turnstile"
+      },
+      {
+       "type": "sign",
+       "label": "The curtain"
+      },
+      {
+       "type": "moment",
+       "text": "Two men are counting money on a salver. What does that show about the hour?",
+       "short": "curtain"
+      },
+      {
+       "type": "sign",
+       "label": "The stall"
+      },
+      {
+       "type": "moment",
+       "text": "The boy feels the young woman speaks to him “out of a sense of duty.” What kind of attention does the passage show?",
+       "short": "stall"
+      },
+      {
+       "type": "sign",
+       "label": "The gallery"
+      },
+      {
+       "type": "moment",
+       "text": "A voice calls from the gallery that the light is out, and the upper hall goes dark. What does that do to the scene?",
+       "short": "gallery"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-trust-thyself.html",
+   "week": 5,
+   "lesson": 1,
+   "folder": "Week 5/Lesson 1",
+   "title": "Trust Thyself",
+   "activities": [
+    {
+     "name": "Resist and Accept",
+     "folder": "Resist Accept",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Resist"
+      },
+      {
+       "type": "sign",
+       "label": "Accept"
+      },
+      {
+       "type": "moment",
+       "text": "Envy and imitation: “envy is ignorance; that imitation is suicide” (Emerson).",
+       "short": "Envy"
+      },
+      {
+       "type": "moment",
+       "text": "The crowd’s opinion: stand by your impression when “the whole cry of voices is on the other side” (Emerson).",
+       "short": "crowds"
+      },
+      {
+       "type": "moment",
+       "text": "Shame: we are “ashamed of that divine idea which each of us represents” (Emerson).",
+       "short": "Shame we"
+      },
+      {
+       "type": "moment",
+       "text": "Hiding as “minors and invalids in a protected corner” (Emerson).",
+       "short": "Hiding"
+      },
+      {
+       "type": "moment",
+       "text": "Your own work: “A man is relieved and gay when he has put his heart into his work and done his best” (Emerson).",
+       "short": "Your own"
+      },
+      {
+       "type": "moment",
+       "text": "Yourself: “take himself for better, for worse, as his portion” (Emerson).",
+       "short": "Yourself"
+      },
+      {
+       "type": "moment",
+       "text": "A part in the world: to be “guides, redeemers, and benefactors” (Emerson).",
+       "short": "part world"
+      },
+      {
+       "type": "moment",
+       "text": "Your time and your place: “the place the divine providence has found for you, the society of your contemporaries, the connection of events” (Emerson).",
+       "short": "Your time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-nonconformist.html",
+   "week": 5,
+   "lesson": 2,
+   "folder": "Week 5/Lesson 2",
+   "title": "The Nonconformist",
+   "activities": [
+    {
+     "name": "Society’s Ledger",
+     "folder": "Soci",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What a member gets"
+      },
+      {
+       "type": "sign",
+       "label": "What a member gives up"
+      },
+      {
+       "type": "sign",
+       "label": "What society asks for or loves"
+      },
+      {
+       "type": "sign",
+       "label": "What society does not love"
+      },
+      {
+       "type": "moment",
+       "text": "the better securing of his bread to each shareholder",
+       "short": "better"
+      },
+      {
+       "type": "moment",
+       "text": "the liberty and culture of the eater",
+       "short": "liberty"
+      },
+      {
+       "type": "moment",
+       "text": "conformity",
+       "short": "conformity"
+      },
+      {
+       "type": "moment",
+       "text": "names and customs",
+       "short": "names"
+      },
+      {
+       "type": "moment",
+       "text": "self-reliance",
+       "short": "selfrelian"
+      },
+      {
+       "type": "moment",
+       "text": "realities and creators",
+       "short": "realities"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-lines-that-land.html",
+   "week": 5,
+   "lesson": 3,
+   "folder": "Week 5/Lesson 3",
+   "title": "Lines That Land",
+   "activities": [
+    {
+     "name": "Does Emerson’s Claim Hold Up?",
+     "folder": "Does Emersons",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“imitation is suicide”",
+       "short": "imitation"
+      },
+      {
+       "type": "moment",
+       "text": "“Society everywhere is in conspiracy against the manhood of every one of its members.”",
+       "short": "Society"
+      },
+      {
+       "type": "moment",
+       "text": "“Nothing is at last sacred but the integrity of your own mind.”",
+       "short": "Nothing"
+      },
+      {
+       "type": "moment",
+       "text": "“No law can be sacred to me but that of my nature.”",
+       "short": "No law can"
+      },
+      {
+       "type": "moment",
+       "text": "“To be great is to be misunderstood.”",
+       "short": "great"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-no-law-but-my-nature.html",
+   "week": 5,
+   "lesson": 4,
+   "folder": "Week 5/Lesson 4",
+   "title": "No Law But My Nature",
+   "activities": [
+    {
+     "name": "What the Text Says, What It Leaves Open",
+     "folder": "Text Says",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The passage says"
+      },
+      {
+       "type": "sign",
+       "label": "The passage leaves open"
+      },
+      {
+       "type": "moment",
+       "text": "He would follow his nature even if he were the Devil’s child",
+       "short": "would"
+      },
+      {
+       "type": "moment",
+       "text": "Right is what suits his make-up, and wrong is what runs against it",
+       "short": "Right"
+      },
+      {
+       "type": "moment",
+       "text": "He need not explain why he seeks or avoids company",
+       "short": "need not"
+      },
+      {
+       "type": "moment",
+       "text": "A way to tell an impulse from above from one from below",
+       "short": "way tell"
+      },
+      {
+       "type": "moment",
+       "text": "Whether his impulses really come from above",
+       "short": "Whether"
+      },
+      {
+       "type": "moment",
+       "text": "Whether his calling is better than a whim",
+       "short": "Whether"
+      }
+     ]
+    },
+    {
+     "name": "The Lecture Hall",
+     "folder": "Lecture Hall",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The lectern"
+      },
+      {
+       "type": "moment",
+       "text": "A friend warns Emerson that his impulses “may be from below, not from above.” How does Emerson answer?",
+       "short": "lectern"
+      },
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "moment",
+       "text": "Emerson pictures a boy looking out from his corner. What does the boy do with the people and facts that pass by?",
+       "short": "window"
+      },
+      {
+       "type": "sign",
+       "label": "The benches"
+      },
+      {
+       "type": "moment",
+       "text": "Emerson tells the speaker what to do tomorrow. What is it?",
+       "short": "benches"
+      },
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "moment",
+       "text": "Emerson writes, “I hope it is somewhat better than whim at last.” What does that sentence admit?",
+       "short": "door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-what-is-in-our-power.html",
+   "week": 6,
+   "lesson": 1,
+   "folder": "Week 6/Lesson 1",
+   "title": "What Is in Our Power",
+   "activities": [
+    {
+     "name": "In Our Power, or Not",
+     "folder": "Our",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Marcus says: in thy power"
+      },
+      {
+       "type": "sign",
+       "label": "Marcus says: not in thy power"
+      },
+      {
+       "type": "moment",
+       "text": "to retire into thyself",
+       "short": "retire"
+      },
+      {
+       "type": "moment",
+       "text": "to exclude all manner of conceit and opinion",
+       "short": "exclude"
+      },
+      {
+       "type": "moment",
+       "text": "to exclude all grief and sorrow from thy soul",
+       "short": "exclude"
+      },
+      {
+       "type": "moment",
+       "text": "all external things belonging either to this thy wretched body, or life",
+       "short": "all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-fellow-workers.html",
+   "week": 6,
+   "lesson": 2,
+   "folder": "Week 6/Lesson 2",
+   "title": "Fellow-Workers",
+   "activities": [
+    {
+     "name": "Part and Whole",
+     "folder": "Part Whole",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A part inside the body"
+      },
+      {
+       "type": "sign",
+       "label": "A part cut off"
+      },
+      {
+       "type": "moment",
+       "text": "fellow-workers, as the feet, the hands, and the eyelids",
+       "short": "fellowwork"
+      },
+      {
+       "type": "moment",
+       "text": "the rows of the upper and under teeth",
+       "short": "rows upper"
+      },
+      {
+       "type": "moment",
+       "text": "all born to be fellow-workers",
+       "short": "all born"
+      },
+      {
+       "type": "moment",
+       "text": "a hand, or a foot, or a head lying by itself",
+       "short": "hand foot"
+      },
+      {
+       "type": "moment",
+       "text": "one who is offended with anything that is happened",
+       "short": "offended"
+      },
+      {
+       "type": "moment",
+       "text": "one who commits any act of uncharitableness",
+       "short": "commits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-self-command.html",
+   "week": 6,
+   "lesson": 3,
+   "folder": "Week 6/Lesson 3",
+   "title": "Self-Command",
+   "activities": [
+    {
+     "name": "Marcus Answers Emerson",
+     "folder": "Marcus Answers",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“imitation is suicide”",
+       "short": "imitation"
+      },
+      {
+       "type": "moment",
+       "text": "“Society everywhere is in conspiracy against the manhood of every one of its members.”",
+       "short": "Society"
+      },
+      {
+       "type": "moment",
+       "text": "“Nothing is at last sacred but the integrity of your own mind.”",
+       "short": "Nothing"
+      },
+      {
+       "type": "moment",
+       "text": "“No law can be sacred to me but that of my nature.”",
+       "short": "No law can"
+      },
+      {
+       "type": "moment",
+       "text": "“What I must do is all that concerns me, not what the people think.”",
+       "short": "I must do"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-accept-what-happens.html",
+   "week": 6,
+   "lesson": 4,
+   "folder": "Week 6/Lesson 4",
+   "title": "Accept What Happens",
+   "activities": [
+    {
+     "name": "Act, or Bear It",
+     "folder": "Act Bear",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The rule says: act",
+       "short": "rule says"
+      },
+      {
+       "type": "moment",
+       "text": "The rule says: do not complain; bear it",
+       "short": "rule says"
+      },
+      {
+       "type": "moment",
+       "text": "a fault you can put right",
+       "short": "fault you"
+      },
+      {
+       "type": "moment",
+       "text": "a person you can teach better",
+       "short": "person you"
+      },
+      {
+       "type": "moment",
+       "text": "a fault you cannot put right",
+       "short": "fault you"
+      },
+      {
+       "type": "moment",
+       "text": "a person you cannot teach better",
+       "short": "person you"
+      }
+     ]
+    },
+    {
+     "name": "The Campaign Tent",
+     "folder": "Campaign Tent",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The lamp"
+      },
+      {
+       "type": "moment",
+       "text": "Marcus says that in a very little while a person will be ashes, and perhaps a name. What does he say a name is?",
+       "short": "lamp"
+      },
+      {
+       "type": "sign",
+       "label": "The cot"
+      },
+      {
+       "type": "moment",
+       "text": "Marcus compares what happens to a person with what a physician prescribes. What does the comparison ask the person to do? (Jove, named at the end, is Jupiter, chief of the Roman gods.)",
+       "short": "cot"
+      },
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "moment",
+       "text": "After a mischance, Marcus turns “Oh, wretched I” into “nay, happy I”. What reason does he give?",
+       "short": "door"
+      },
+      {
+       "type": "sign",
+       "label": "The standard"
+      },
+      {
+       "type": "moment",
+       "text": "Marcus says a person should blame nobody. What does he say to do when a fault is in his power to put right?",
+       "short": "standard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-collar.html",
+   "week": 7,
+   "lesson": 1,
+   "folder": "Week 7/Lesson 1",
+   "title": "The Collar",
+   "activities": [
+    {
+     "name": "One Way to Divide the Speech",
+     "folder": "Way",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "says he is free and will leave"
+      },
+      {
+       "type": "sign",
+       "label": "counts what he has lost"
+      },
+      {
+       "type": "sign",
+       "label": "tells his own heart what to do"
+      },
+      {
+       "type": "sign",
+       "label": "reports a voice and his reply"
+      },
+      {
+       "type": "moment",
+       "text": "free as the rode",
+       "short": "free rode"
+      },
+      {
+       "type": "moment",
+       "text": "Have I no harvest but a thorn",
+       "short": "Have I no"
+      },
+      {
+       "type": "moment",
+       "text": "Not so, my heart",
+       "short": "Not so my"
+      },
+      {
+       "type": "moment",
+       "text": "Me thoughts I heard one calling",
+       "short": "Me"
+      },
+      {
+       "type": "moment",
+       "text": "Before my tears did drown it",
+       "short": "Before my"
+      },
+      {
+       "type": "moment",
+       "text": "Thy rope of sands",
+       "short": "Thy rope"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-tyger.html",
+   "week": 7,
+   "lesson": 2,
+   "folder": "Week 7/Lesson 2",
+   "title": "The Tiger",
+   "activities": [
+    {
+     "name": "What Each Question Asks",
+     "folder": "Each",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The maker’s power"
+      },
+      {
+       "type": "sign",
+       "label": "The maker’s nerve"
+      },
+      {
+       "type": "sign",
+       "label": "What the maker did or felt"
+      },
+      {
+       "type": "moment",
+       "text": "Could frame thy fearful symmetry?",
+       "short": "Could"
+      },
+      {
+       "type": "moment",
+       "text": "Could twist the sinews of thy heart?",
+       "short": "Could"
+      },
+      {
+       "type": "moment",
+       "text": "What the hand dare seize the fire?",
+       "short": "hand dare"
+      },
+      {
+       "type": "moment",
+       "text": "Dare its deadly terrors clasp?",
+       "short": "Dare its"
+      },
+      {
+       "type": "moment",
+       "text": "Dare frame thy fearful symmetry?",
+       "short": "Dare frame"
+      },
+      {
+       "type": "moment",
+       "text": "Did He smile His work to see?",
+       "short": "Did smile"
+      },
+      {
+       "type": "moment",
+       "text": "Did He who made the lamb make thee?",
+       "short": "Did made"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-hammer-and-bird.html",
+   "week": 7,
+   "lesson": 3,
+   "folder": "Week 7/Lesson 3",
+   "title": "Hammer and Bird",
+   "activities": [
+    {
+     "name": "Figures in the Lines",
+     "folder": "Figures Lines",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Apostrophe"
+      },
+      {
+       "type": "sign",
+       "label": "Personification"
+      },
+      {
+       "type": "sign",
+       "label": "Extended metaphor"
+      },
+      {
+       "type": "moment",
+       "text": "Not so, my heart",
+       "short": "Not so my"
+      },
+      {
+       "type": "moment",
+       "text": "Tiger, tiger, burning bright",
+       "short": "Tiger"
+      },
+      {
+       "type": "moment",
+       "text": "the stars threw down their spears",
+       "short": "stars"
+      },
+      {
+       "type": "moment",
+       "text": "watered heaven with their tears",
+       "short": "watered"
+      },
+      {
+       "type": "moment",
+       "text": "Hope is the thing with feathers / That perches in the soul, / And sings the tune without the words, / And never stops at all,",
+       "short": "Hope thing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-the-thing-with-feathers.html",
+   "week": 7,
+   "lesson": 4,
+   "folder": "Week 7/Lesson 4",
+   "title": "The Thing With Feathers",
+   "activities": [
+    {
+     "name": "Three Ways to End",
+     "folder": "Three Ways End",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Herbert “The Collar”"
+      },
+      {
+       "type": "sign",
+       "label": "Blake “The Tiger”"
+      },
+      {
+       "type": "sign",
+       "label": "Dickinson “Hope”"
+      },
+      {
+       "type": "moment",
+       "text": "The last line is the speaker’s reply to a call",
+       "short": "last line"
+      },
+      {
+       "type": "moment",
+       "text": "The poem ends by reporting what the speaker replied, in his own words",
+       "short": "poem ends"
+      },
+      {
+       "type": "moment",
+       "text": "The last stanza repeats the first, with one word changed",
+       "short": "last"
+      },
+      {
+       "type": "moment",
+       "text": "The speaker speaks to an animal",
+       "short": "speaker"
+      },
+      {
+       "type": "moment",
+       "text": "The last two lines say what hope never did",
+       "short": "last two"
+      },
+      {
+       "type": "moment",
+       "text": "No line of the poem is a question",
+       "short": "No line"
+      }
+     ]
+    },
+    {
+     "name": "The Parish Church",
+     "folder": "Parish Church",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The table"
+      },
+      {
+       "type": "moment",
+       "text": "In lines 4 and 5 the speaker says his lines and life are free. What does he compare his freedom to?",
+       "short": "table"
+      },
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "moment",
+       "text": "The fourth stanza names the tools of a smith. Which tools does it name?",
+       "short": "door"
+      },
+      {
+       "type": "sign",
+       "label": "The sill"
+      },
+      {
+       "type": "moment",
+       "text": "When does the stanza say the bird is heard sweetest?",
+       "short": "sill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-what-makes-a-monster.html",
+   "week": 8,
+   "lesson": 1,
+   "folder": "Week 8/Lesson 1",
+   "title": "What Makes a Monster?",
+   "activities": [
+    {
+     "name": "The Monster Map",
+     "folder": "Monster Map",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In the body"
+      },
+      {
+       "type": "sign",
+       "label": "In the conduct"
+      },
+      {
+       "type": "sign",
+       "label": "In the maker"
+      },
+      {
+       "type": "sign",
+       "label": "Somewhere else"
+      },
+      {
+       "type": "sign",
+       "label": "No monster here"
+      },
+      {
+       "type": "sign",
+       "label": "The text does not say"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor",
+       "short": "Gregor"
+      },
+      {
+       "type": "moment",
+       "text": "The Samsa household",
+       "short": "Samsa"
+      },
+      {
+       "type": "moment",
+       "text": "Blake’s tiger",
+       "short": "Blakes"
+      },
+      {
+       "type": "moment",
+       "text": "Marcus’s wrongdoer",
+       "short": "Marcuss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-sacrifice-or-self-destruction.html",
+   "week": 8,
+   "lesson": 2,
+   "folder": "Week 8/Lesson 2",
+   "title": "Sacrifice or Self-Destruction?",
+   "activities": [
+    {
+     "name": "The Giving-Up Map",
+     "folder": "GivingUp",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A gift of the self"
+      },
+      {
+       "type": "sign",
+       "label": "A loss of the self"
+      },
+      {
+       "type": "sign",
+       "label": "Both at once"
+      },
+      {
+       "type": "sign",
+       "label": "Neither a gift nor a loss"
+      },
+      {
+       "type": "sign",
+       "label": "The text does not say"
+      },
+      {
+       "type": "moment",
+       "text": "Marcus, rising to work",
+       "short": "Marcus"
+      },
+      {
+       "type": "moment",
+       "text": "Emerson’s nonconformist",
+       "short": "Emersons"
+      },
+      {
+       "type": "moment",
+       "text": "Miss Brill, putting away the fur",
+       "short": "Miss Brill"
+      },
+      {
+       "type": "moment",
+       "text": "Gregor, at his end",
+       "short": "Gregor end"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson3-one-claim-many-texts.html",
+   "week": 8,
+   "lesson": 3,
+   "folder": "Week 8/Lesson 3",
+   "title": "One Claim, Many Texts",
+   "activities": [
+    {
+     "name": "Join Two Texts",
+     "folder": "Join Two Texts",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“when she put the lid on she thought she heard something crying” (Mansfield)",
+       "short": "when put"
+      },
+      {
+       "type": "moment",
+       "text": "“she was part of the performance after all” (Mansfield)",
+       "short": "part"
+      },
+      {
+       "type": "moment",
+       "text": "“Why does she come here at all—who wants her? Why doesn’t she keep her silly old mug at home” (Mansfield)",
+       "short": "Why does"
+      },
+      {
+       "type": "moment",
+       "text": "“Gazing up into the darkness I saw myself as a creature driven and derided by vanity” (Joyce)",
+       "short": "Gazing"
+      },
+      {
+       "type": "moment",
+       "text": "“Nothing is at last sacred but the integrity of your own mind” (Emerson)",
+       "short": "Nothing"
+      },
+      {
+       "type": "moment",
+       "text": "“Society everywhere is in conspiracy against the manhood of every one of its members” (Emerson)",
+       "short": "Society"
+      },
+      {
+       "type": "moment",
+       "text": "“this transgressor, whosoever he be, is my kinsman” (Marcus Aurelius)",
+       "short": "this"
+      },
+      {
+       "type": "moment",
+       "text": "“a hand, or a foot, or a head lying by itself” (Marcus Aurelius)",
+       "short": "hand foot"
+      },
+      {
+       "type": "moment",
+       "text": "“Me thoughts I heard one calling, Childe: / And I reply'd, My Lord.” (Herbert 35-36)",
+       "short": "Me"
+      },
+      {
+       "type": "moment",
+       "text": "“Did He who made the lamb make thee” (Blake 20)",
+       "short": "Did made"
+      },
+      {
+       "type": "moment",
+       "text": "“Hope is the thing with feathers / That perches in the soul” (Dickinson 1-2)",
+       "short": "Hope thing"
+      },
+      {
+       "type": "moment",
+       "text": "“Yet, never, in extremity, / It asked a crumb of me” (Dickinson 11-12)",
+       "short": "Yet never"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-alone-in-the-cosmos.html",
+   "week": 8,
+   "lesson": 4,
+   "folder": "Week 8/Lesson 4",
+   "title": "Alone in the Cosmos?",
+   "activities": [
+    {
+     "name": "Your Verdict",
+     "folder": "Your Verdict",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Documented: a source you can point to shows it",
+       "short": "Documented"
+      },
+      {
+       "type": "moment",
+       "text": "Inferred: reasoned from sources, but no source says it",
+       "short": "Inferred"
+      },
+      {
+       "type": "moment",
+       "text": "Invented: no source shows it; it was made up",
+       "short": "Invented"
+      },
+      {
+       "type": "moment",
+       "text": "Kafka was born in Prague in 1883.",
+       "short": "Kafka born"
+      },
+      {
+       "type": "moment",
+       "text": "Kafka worked at the Workers’ Accident Insurance Institute.",
+       "short": "Kafka"
+      },
+      {
+       "type": "moment",
+       "text": "Kafka wrote in German.",
+       "short": "Kafka"
+      },
+      {
+       "type": "moment",
+       "text": "Because he spent his days in an insurance office, the offices in his stories probably owe something to what he saw at work.",
+       "short": "Because"
+      },
+      {
+       "type": "moment",
+       "text": "In a city of mostly Czech speakers, he probably heard more Czech than German in the streets each day.",
+       "short": "city"
+      },
+      {
+       "type": "moment",
+       "text": "Kafka kept a pet beetle in his Prague flat, and it gave him the idea for Gregor.",
+       "short": "Kafka kept"
+      },
+      {
+       "type": "moment",
+       "text": "A locked door in the Institute’s director’s office was the model for Gregor’s door.",
+       "short": "locked"
+      }
+     ]
+    },
+    {
+     "name": "The Gallery",
+     "folder": "Gallery",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The magazine picture"
+      },
+      {
+       "type": "moment",
+       "text": "In the picture, what does the lady hold out toward the viewer?",
+       "short": "magazine"
+      },
+      {
+       "type": "sign",
+       "label": "The fur necklet"
+      },
+      {
+       "type": "moment",
+       "text": "Miss Brill usually stops at the baker’s on her way home. Where does she go instead?",
+       "short": "fur"
+      },
+      {
+       "type": "sign",
+       "label": "The lectern"
+      },
+      {
+       "type": "moment",
+       "text": "Emerson says the voices heard in solitude grow faint and inaudible. When?",
+       "short": "lectern"
+      },
+      {
+       "type": "sign",
+       "label": "The lamp"
+      },
+      {
+       "type": "moment",
+       "text": "What does Marcus say a person is like who cuts himself off?",
+       "short": "lamp"
+      },
+      {
+       "type": "sign",
+       "label": "The sill"
+      },
+      {
+       "type": "moment",
+       "text": "What does the speaker say hope has never done?",
+       "short": "sill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "itw1-enter-a-world.html",
+   "week": 2,
+   "lesson": 5,
+   "folder": "Week 2/Lesson 5",
+   "title": "Enter a World",
+   "activities": [
+    {
+     "name": "Choose a World",
+     "folder": "Choo",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "w-kurukshetra",
+       "label": "Kurukshetra, Arjuna's India",
+       "credit": "Picture: Folio from a Razmnama, ca. 1616–17. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-buddha",
+       "label": "The Buddha's India",
+       "credit": "Picture: Buddha Preaching, Thailand, 8th–early 9th century. Made in Thailand, many centuries after this world, as an image of the Buddha. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-lu",
+       "label": "Lu in the Spring and Autumn period",
+       "credit": "Picture: Life of Confucius, printed books, Qing dynasty. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-athens",
+       "label": "Athens of Socrates and Aristotle",
+       "credit": "Picture: Church, The Parthenon, 1871. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-galilee",
+       "label": "Galilee and Judea",
+       "credit": "Picture: Breenbergh, The Preaching of John the Baptist, 1634. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-rome",
+       "label": "Rome and the Danube camps, 170s",
+       "credit": "Picture: Silver denarius of Marcus Aurelius, 176–177 CE. A coin struck in this world's own decade. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-mecca",
+       "label": "Mecca and Medina",
+       "credit": "Picture: Folio from a Qur'an manuscript, late 9th–early 10th century. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-geneva",
+       "label": "Geneva, Ingolstadt, and the Arctic, 1790s",
+       "credit": "Picture: View of Vevey on Lake Geneva, 19th century. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-concord",
+       "label": "Concord, 1841",
+       "credit": "Picture: a New England village street in the early 1840s. AI-generated image, not a real view of Concord. The people are not real people."
+      },
+      {
+       "type": "picture",
+       "img": "w-nietzsche",
+       "label": "Nietzsche's Europe, 1880s",
+       "credit": "Picture: Hodler, The Dream of the Shepherd, 1896. A painting chosen to suggest this world, not a picture of it. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-prague",
+       "label": "Prague, 1912–1915",
+       "credit": "Picture: Redouté, A Stag Beetle. A painting chosen to suggest this world, not a picture of it. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-middle-earth",
+       "label": "Middle-earth and the Shire",
+       "credit": "Picture: Constable, Stoke-by-Nayland, ca. 1810–11. A painting chosen to suggest this world, not a picture of it. The Metropolitan Museum of Art, public domain."
+      }
+     ]
+    },
+    {
+     "name": "Where You Stand",
+     "folder": "Where You Stand",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In the world"
+      },
+      {
+       "type": "sign",
+       "label": "In the present"
+      },
+      {
+       "type": "moment",
+       "text": "A magistrate of Geneva addressing the town council in the 1790s",
+       "short": "magistrate"
+      },
+      {
+       "type": "moment",
+       "text": "A journalist today, writing about a lab that races ahead of its own questions, with Frankenstein as her lens",
+       "short": "journalist"
+      },
+      {
+       "type": "moment",
+       "text": "A tax collector in Galilee, defending his living to his town",
+       "short": "tax"
+      },
+      {
+       "type": "moment",
+       "text": "A podcaster today who asks what the Sermon on the Mount asks of public policy",
+       "short": "podcaster"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "itw3-the-letter-and-the-evidence.html",
+   "week": 6,
+   "lesson": 5,
+   "folder": "Week 6/Lesson 5",
+   "title": "The Letter and the Evidence",
+   "activities": [
+    {
+     "name": "What Counts as Primary",
+     "folder": "Counts Primary",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Primary"
+      },
+      {
+       "type": "sign",
+       "label": "Later writing"
+      },
+      {
+       "type": "moment",
+       "text": "A letter written by someone who lived through the events",
+       "short": "letter"
+      },
+      {
+       "type": "moment",
+       "text": "A textbook chapter on the period, printed this year",
+       "short": "textbook"
+      },
+      {
+       "type": "moment",
+       "text": "A newspaper report printed in the week it happened",
+       "short": "newspaper"
+      },
+      {
+       "type": "moment",
+       "text": "A film made a century later about the same events",
+       "short": "film made"
+      },
+      {
+       "type": "moment",
+       "text": "A speech from the period, in a translation",
+       "short": "speech"
+      },
+      {
+       "type": "moment",
+       "text": "A scholar’s article about that speech, printed last year",
+       "short": "scholars"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "itw4-make-the-case.html",
+   "week": 8,
+   "lesson": 5,
+   "folder": "Week 8/Lesson 5",
+   "title": "Make the Case",
+   "activities": [
+    {
+     "name": "Three Kinds of Claim",
+     "folder": "Three Kinds",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Documented"
+      },
+      {
+       "type": "sign",
+       "label": "Inferred"
+      },
+      {
+       "type": "sign",
+       "label": "Invented"
+      },
+      {
+       "type": "moment",
+       "text": "The register for that year records the vote, and I have the page.",
+       "short": "register"
+      },
+      {
+       "type": "moment",
+       "text": "No one wrote down why the vote was close, but three members had lost money that year, so fear of loss probably played a part.",
+       "short": "No wrote"
+      },
+      {
+       "type": "moment",
+       "text": "A baker in the crowd whispered that the council was afraid.",
+       "short": "baker"
+      },
+      {
+       "type": "moment",
+       "text": "The author of the article says the law passed in the spring, and I have checked the page.",
+       "short": "author"
+      },
+      {
+       "type": "moment",
+       "text": "The sources never name the magistrate’s wife, so I call her Marie.",
+       "short": "sources"
+      },
+      {
+       "type": "moment",
+       "text": "The harvest failed that year, the register says, and the price of bread is in the same register, so people were probably hungry.",
+       "short": "harvest"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
