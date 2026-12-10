@@ -1,0 +1,1991 @@
+{
+ "module": "The Fellowship of the Ring",
+ "lessons": [
+  {
+   "page": "w1-lesson1-an-ordinary-hobbit.html",
+   "week": 1,
+   "lesson": 1,
+   "folder": "Week 1/Lesson 1",
+   "title": "An Ordinary Hobbit",
+   "activities": [
+    {
+     "name": "What They Value, What They Forget",
+     "folder": "They Value",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What hobbits value"
+      },
+      {
+       "type": "sign",
+       "label": "What they have stopped"
+      },
+      {
+       "type": "moment",
+       "text": "Parties, and giving presents at them",
+       "short": "Parties"
+      },
+      {
+       "type": "moment",
+       "text": "Good farmland, tilled and tidy",
+       "short": "Good"
+      },
+      {
+       "type": "moment",
+       "text": "Eating often, and well",
+       "short": "Eating"
+      },
+      {
+       "type": "moment",
+       "text": "Family histories, kept with care",
+       "short": "Family"
+      },
+      {
+       "type": "moment",
+       "text": "The people who guard the long peace",
+       "short": "people"
+      },
+      {
+       "type": "moment",
+       "text": "Reports of strange creatures near the borders",
+       "short": "Reports"
+      },
+      {
+       "type": "moment",
+       "text": "The world beyond the Shire",
+       "short": "world"
+      },
+      {
+       "type": "moment",
+       "text": "What the old weapons on their walls were made for",
+       "short": "old"
+      }
+     ]
+    },
+    {
+     "name": "From the Finding to the Party",
+     "folder": "Finding Party",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Bilbo adopts Frodo as his heir, twelve years before the party",
+       "short": "Bilbo"
+      },
+      {
+       "type": "moment",
+       "text": "Bilbo finds a ring, and wins a riddle-game against its owner",
+       "short": "Bilbo"
+      },
+      {
+       "type": "moment",
+       "text": "Bilbo leaves Bag End and Frodo keeps the ring",
+       "short": "Bilbo"
+      },
+      {
+       "type": "moment",
+       "text": "Bilbo comes home to Bag End, in S.R. 1342",
+       "short": "Bilbo"
+      },
+      {
+       "type": "moment",
+       "text": "Bilbo’s 111th birthday party, in S.R. 1401",
+       "short": "Bilbos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-shadow-of-the-past.html",
+   "week": 1,
+   "lesson": 2,
+   "folder": "Week 1/Lesson 2",
+   "title": "The Shadow of the Past",
+   "activities": [
+    {
+     "name": "What Made Gollum?",
+     "folder": "Made Gollum",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "His family shuns him, and his grandmother turns him out",
+       "short": "family"
+      },
+      {
+       "type": "moment",
+       "text": "He strangles Déagol and takes the ring",
+       "short": "strangle"
+      },
+      {
+       "type": "moment",
+       "text": "In the black dark, the ring eats at his mind",
+       "short": "black"
+      },
+      {
+       "type": "moment",
+       "text": "He sees the ring and wants it",
+       "short": "sees"
+      },
+      {
+       "type": "moment",
+       "text": "He wanders up the river and hides under the mountains",
+       "short": "wanders"
+      },
+      {
+       "type": "moment",
+       "text": "He uses it to learn secrets and puts them to crooked uses",
+       "short": "uses"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-ring-of-gyges.html",
+   "week": 1,
+   "lesson": 4,
+   "folder": "Week 1/Lesson 4",
+   "title": "The Ring of Gyges",
+   "activities": [
+    {
+     "name": "Two Rings",
+     "folder": "Two Rings",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The same in both"
+      },
+      {
+       "type": "sign",
+       "label": "Different"
+      },
+      {
+       "type": "moment",
+       "text": "The place where the ring is found",
+       "short": "place"
+      },
+      {
+       "type": "moment",
+       "text": "The wearer can be hidden from sight",
+       "short": "wearer"
+      },
+      {
+       "type": "moment",
+       "text": "What the man who takes it does with it",
+       "short": "man"
+      },
+      {
+       "type": "moment",
+       "text": "When the killing comes",
+       "short": "When"
+      },
+      {
+       "type": "moment",
+       "text": "Whether the story gives the ring a will of its own",
+       "short": "Whether"
+      },
+      {
+       "type": "moment",
+       "text": "The finder did not make the ring",
+       "short": "finder"
+      },
+      {
+       "type": "moment",
+       "text": "The finder comes upon it by chance",
+       "short": "finder"
+      },
+      {
+       "type": "moment",
+       "text": "Both rings are made of gold",
+       "short": "Both"
+      }
+     ]
+    },
+    {
+     "name": "The Story of Gyges",
+     "folder": "Story Gyges",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The pasture in the storm"
+      },
+      {
+       "type": "moment",
+       "text": "In the story Gyges is a shepherd in the king’s service, not a known villain. Why does that suit Glaucon’s test?",
+       "short": "pasture"
+      },
+      {
+       "type": "sign",
+       "label": "The opening in the earth"
+      },
+      {
+       "type": "moment",
+       "text": "Gyges was feeding his flock when the earth opened. What does that say about how he came to the ring?",
+       "short": "opening"
+      },
+      {
+       "type": "sign",
+       "label": "The bronze horse"
+      },
+      {
+       "type": "moment",
+       "text": "Gyges looks in at the doors of the horse. What does he take with him when he climbs out?",
+       "short": "bronze"
+      },
+      {
+       "type": "sign",
+       "label": "The shepherds' meeting"
+      },
+      {
+       "type": "moment",
+       "text": "Gyges turns the collet of the ring inward in front of the other shepherds. What do they do?",
+       "short": "shepherd"
+      },
+      {
+       "type": "sign",
+       "label": "The road to the court"
+      },
+      {
+       "type": "moment",
+       "text": "Gyges uses the ring to get himself sent to the king. What does Glaucon want this to show?",
+       "short": "road"
+      },
+      {
+       "type": "sign",
+       "label": "Socrates answers"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates adds the helmet of Hades. Why add a second way to be unseen?",
+       "short": "Socrates"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-leaving-home.html",
+   "week": 2,
+   "lesson": 1,
+   "folder": "Week 2/Lesson 1",
+   "title": "Leaving Home",
+   "activities": [
+    {
+     "name": "Two Ways to Leave",
+     "folder": "Two Ways Leave",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The same in both"
+      },
+      {
+       "type": "sign",
+       "label": "Different"
+      },
+      {
+       "type": "moment",
+       "text": "How each one feels about going",
+       "short": "How each"
+      },
+      {
+       "type": "moment",
+       "text": "How each one gets out of the garden",
+       "short": "How each"
+      },
+      {
+       "type": "moment",
+       "text": "What the neighbors are told",
+       "short": "neighbor"
+      },
+      {
+       "type": "moment",
+       "text": "Neither one sets out alone",
+       "short": "Neither"
+      },
+      {
+       "type": "moment",
+       "text": "Who carries the Ring out of the door",
+       "short": "carries"
+      },
+      {
+       "type": "moment",
+       "text": "A friend who knows the plan beforehand",
+       "short": "friend"
+      }
+     ]
+    },
+    {
+     "name": "The Order of the Leaving",
+     "folder": "Order Leaving",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Gandalf goes south for news and does not come back in time",
+       "short": "Gandalf"
+      },
+      {
+       "type": "moment",
+       "text": "Gandalf says Frodo should go quietly and soon",
+       "short": "Gandalf"
+      },
+      {
+       "type": "moment",
+       "text": "Frodo gives Sam the key and the three hobbits slip away across the fields",
+       "short": "Frodo"
+      },
+      {
+       "type": "moment",
+       "text": "The Shire hears that Frodo has sold Bag End to the Sackville-Bagginses",
+       "short": "Shire"
+      },
+      {
+       "type": "moment",
+       "text": "Frodo gives a small farewell dinner and still no Gandalf comes",
+       "short": "Frodo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-seen-only-as-what-you-carry.html",
+   "week": 2,
+   "lesson": 2,
+   "folder": "Week 2/Lesson 2",
+   "title": "Seen Only as What You Carry",
+   "activities": [
+    {
+     "name": "Three Ways of Seeing",
+     "folder": "Three Ways",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Rider"
+      },
+      {
+       "type": "sign",
+       "label": "Farmer Maggot"
+      },
+      {
+       "type": "sign",
+       "label": "His friends"
+      },
+      {
+       "type": "moment",
+       "text": "Remembers him as the boy who took his mushrooms",
+       "short": "Remember"
+      },
+      {
+       "type": "moment",
+       "text": "Knows he is miserable, and will not let him go alone",
+       "short": "Knows"
+      },
+      {
+       "type": "moment",
+       "text": "Asks for the name Baggins and offers gold for news",
+       "short": "Asks"
+      },
+      {
+       "type": "moment",
+       "text": "Feeds them, drives them on, and sends a basket",
+       "short": "Feeds"
+      },
+      {
+       "type": "moment",
+       "text": "Sways and searches the ground by the river",
+       "short": "Sways"
+      },
+      {
+       "type": "moment",
+       "text": "Has ponies and supplies ready for the road",
+       "short": "Has"
+      },
+      {
+       "type": "moment",
+       "text": "Advises him to stay home and keep out of trouble",
+       "short": "Advises"
+      },
+      {
+       "type": "moment",
+       "text": "Never says a word to Frodo himself",
+       "short": "Never"
+      },
+      {
+       "type": "moment",
+       "text": "Calls him by a loving name and laughs at his face",
+       "short": "Calls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-a-conspiracy-of-friends.html",
+   "week": 2,
+   "lesson": 4,
+   "folder": "Week 2/Lesson 4",
+   "title": "A Conspiracy of Friends",
+   "activities": [
+    {
+     "name": "Two Groups of Friends",
+     "folder": "Two Groups",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The same for both"
+      },
+      {
+       "type": "sign",
+       "label": "Different"
+      },
+      {
+       "type": "moment",
+       "text": "A small group of close friends",
+       "short": "small"
+      },
+      {
+       "type": "moment",
+       "text": "Where they meet",
+       "short": "Where"
+      },
+      {
+       "type": "moment",
+       "text": "Why they meet",
+       "short": "Why they"
+      },
+      {
+       "type": "moment",
+       "text": "How the friends came together",
+       "short": "How"
+      },
+      {
+       "type": "moment",
+       "text": "They gather in private, away from others",
+       "short": "They"
+      },
+      {
+       "type": "moment",
+       "text": "What it costs if they are found",
+       "short": "costs if"
+      },
+      {
+       "type": "moment",
+       "text": "Each friend brings something different",
+       "short": "Each"
+      }
+     ]
+    },
+    {
+     "name": "Birmingham, 1911",
+     "folder": "Birmingham",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The school library"
+      },
+      {
+       "type": "moment",
+       "text": "How did Merry and Pippin come to know Frodo’s secret?",
+       "short": "school"
+      },
+      {
+       "type": "sign",
+       "label": "The street outside"
+      },
+      {
+       "type": "moment",
+       "text": "Why does Frodo keep away from the village in Chapter 3?",
+       "short": "street"
+      },
+      {
+       "type": "sign",
+       "label": "Tea at Barrow’s"
+      },
+      {
+       "type": "moment",
+       "text": "What does Farmer Maggot do for the hobbits in Chapter 4?",
+       "short": "Tea"
+      },
+      {
+       "type": "sign",
+       "label": "A table with four cups"
+      },
+      {
+       "type": "moment",
+       "text": "What do Merry and Pippin tell Frodo they will do?",
+       "short": "table"
+      },
+      {
+       "type": "sign",
+       "label": "The club’s aim"
+      },
+      {
+       "type": "moment",
+       "text": "What is Fatty Bolger’s part in the plan?",
+       "short": "clubs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-old-forest.html",
+   "week": 3,
+   "lesson": 1,
+   "folder": "Week 3/Lesson 1",
+   "title": "The Old Forest",
+   "activities": [
+    {
+     "name": "Real Wood, Story Wood",
+     "folder": "Real Wood",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A real wood could do this"
+      },
+      {
+       "type": "sign",
+       "label": "Only in the story"
+      },
+      {
+       "type": "moment",
+       "text": "Crowd in on a path until the walkers feel shut in",
+       "short": "Crowd"
+      },
+      {
+       "type": "moment",
+       "text": "Move so that the path is somewhere else when you look again",
+       "short": "Move so"
+      },
+      {
+       "type": "moment",
+       "text": "Drop a heavy branch with a crash just behind a traveler",
+       "short": "Drop"
+      },
+      {
+       "type": "moment",
+       "text": "Pass news to one another after dark, in a language of their own",
+       "short": "Pass"
+      },
+      {
+       "type": "moment",
+       "text": "Let a faint path fade out under the trees",
+       "short": "Let"
+      },
+      {
+       "type": "moment",
+       "text": "Sing the walkers to sleep, then close a crack around them",
+       "short": "Sing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-house-of-tom-bombadil.html",
+   "week": 3,
+   "lesson": 2,
+   "folder": "Week 3/Lesson 2",
+   "title": "The House of Tom Bombadil",
+   "activities": [
+    {
+     "name": "Give and Ask",
+     "folder": "Give Ask",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What the hosts give"
+      },
+      {
+       "type": "sign",
+       "label": "What the hosts ask"
+      },
+      {
+       "type": "moment",
+       "text": "Basins of hot water, slippers by each bed and a supper laid out",
+       "short": "Basins"
+      },
+      {
+       "type": "moment",
+       "text": "Many questions, until Frodo has told his story",
+       "short": "Many"
+      },
+      {
+       "type": "moment",
+       "text": "Soft beds, and a promise that the night will be quiet",
+       "short": "Soft"
+      },
+      {
+       "type": "moment",
+       "text": "A look at the Ring",
+       "short": "look"
+      },
+      {
+       "type": "moment",
+       "text": "A rhyme to sing in danger, and the way north",
+       "short": "rhyme"
+      },
+      {
+       "type": "moment",
+       "text": "That the guests sit quiet and rest while the hosts clear the table",
+       "short": "guests"
+      },
+      {
+       "type": "moment",
+       "text": "A dagger for each hobbit from the barrow treasure",
+       "short": "dagger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-barrow-downs.html",
+   "week": 3,
+   "lesson": 4,
+   "folder": "Week 3/Lesson 4",
+   "title": "The Barrow-downs",
+   "activities": [
+    {
+     "name": "Wayland’s Smithy, drawn",
+     "folder": "Waylands",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The older mound"
+      },
+      {
+       "type": "moment",
+       "text": "What does Tom advise the hobbits to do if they go near a barrow?",
+       "short": "older"
+      },
+      {
+       "type": "sign",
+       "label": "The great stones"
+      },
+      {
+       "type": "moment",
+       "text": "What does Tom give each of the hobbits from the mound?",
+       "short": "great"
+      },
+      {
+       "type": "sign",
+       "label": "The long mound"
+      },
+      {
+       "type": "moment",
+       "text": "What happens when Frodo hurries ahead through the fog?",
+       "short": "long"
+      },
+      {
+       "type": "sign",
+       "label": "The view over the Vale"
+      },
+      {
+       "type": "moment",
+       "text": "From the hill-top, which way do the Barrow-downs lie?",
+       "short": "view"
+      },
+      {
+       "type": "sign",
+       "label": "The standing stone"
+      },
+      {
+       "type": "moment",
+       "text": "What happens while the hobbits lie in the sun by the stone?",
+       "short": "standing"
+      },
+      {
+       "type": "sign",
+       "label": "The post by the track"
+      },
+      {
+       "type": "moment",
+       "text": "What does Tom bring back with the hobbits’ own ponies?",
+       "short": "post"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-prancing-pony.html",
+   "week": 4,
+   "lesson": 1,
+   "folder": "Week 4/Lesson 1",
+   "title": "At the Prancing Pony",
+   "activities": [
+    {
+     "name": "Welcome and Danger in One Room",
+     "folder": "Welcome Danger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Signs of welcome"
+      },
+      {
+       "type": "sign",
+       "label": "Signs of danger"
+      },
+      {
+       "type": "moment",
+       "text": "Supper laid in a little parlour",
+       "short": "Supper"
+      },
+      {
+       "type": "moment",
+       "text": "A Bree-lander who eyes them as if he knows a secret",
+       "short": "Breeland"
+      },
+      {
+       "type": "moment",
+       "text": "The Underhills who greet Frodo as a cousin",
+       "short": "Underhil"
+      },
+      {
+       "type": "moment",
+       "text": "A stranger's whisper that Frodo must act quickly",
+       "short": "stranger"
+      },
+      {
+       "type": "moment",
+       "text": "The landlord's invitation to join the company",
+       "short": "landlord"
+      },
+      {
+       "type": "moment",
+       "text": "The gatekeeper's questions after dark",
+       "short": "gatekeep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-strider.html",
+   "week": 4,
+   "lesson": 2,
+   "folder": "Week 4/Lesson 2",
+   "title": "Strider",
+   "activities": [
+    {
+     "name": "First Looks and What Came to Light",
+     "folder": "First Looks",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What the first look"
+      },
+      {
+       "type": "sign",
+       "label": "What deeds"
+      },
+      {
+       "type": "moment",
+       "text": "The innkeeper's advice against trusting a Ranger",
+       "short": "innkeepe"
+      },
+      {
+       "type": "moment",
+       "text": "Strider leaving the Road and guiding them by hidden ways",
+       "short": "Strider"
+      },
+      {
+       "type": "moment",
+       "text": "Bill Ferny's sneer and bad name for Strider",
+       "short": "Bill"
+      },
+      {
+       "type": "moment",
+       "text": "Strider finding healing leaves in the dark for the wound",
+       "short": "Strider"
+      },
+      {
+       "type": "moment",
+       "text": "A bony, underfed old pony",
+       "short": "bony"
+      },
+      {
+       "type": "moment",
+       "text": "A rider sent from Rivendell to find them",
+       "short": "rider"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-a-seat-at-the-table.html",
+   "week": 4,
+   "lesson": 4,
+   "folder": "Week 4/Lesson 4",
+   "title": "A Seat at the Table",
+   "activities": [
+    {
+     "name": "A kitchen and a dining room, drawn",
+     "folder": "kitchen dining",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The kitchen door"
+      },
+      {
+       "type": "moment",
+       "text": "The speaker says that “they” send him to the kitchen. What does the word “send” show about who decides where he eats?",
+       "short": "kitchen"
+      },
+      {
+       "type": "sign",
+       "label": "The kitchen table"
+      },
+      {
+       "type": "moment",
+       "text": "In the kitchen the speaker laughs, eats well and grows strong. What does this show about how he faces being sent there?",
+       "short": "kitchen"
+      },
+      {
+       "type": "sign",
+       "label": "The swinging door"
+      },
+      {
+       "type": "moment",
+       "text": "The poem moves from what is done to the speaker now to the word “Tomorrow.” What changes at this point?",
+       "short": "swinging"
+      },
+      {
+       "type": "sign",
+       "label": "The dining table"
+      },
+      {
+       "type": "moment",
+       "text": "What does the word “dare” show about the people at the dining table?",
+       "short": "dining"
+      },
+      {
+       "type": "sign",
+       "label": "The window onto the street"
+      },
+      {
+       "type": "moment",
+       "text": "The poem begins with “I, too, sing America” and ends with “I, too, am America.” What changes in the last line?",
+       "short": "window"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-many-meetings.html",
+   "week": 5,
+   "lesson": 1,
+   "folder": "Week 5/Lesson 1",
+   "title": "Many Meetings",
+   "activities": [
+    {
+     "name": "What the House Gives",
+     "folder": "House Gives",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rest and healing"
+      },
+      {
+       "type": "sign",
+       "label": "Company and news"
+      },
+      {
+       "type": "moment",
+       "text": "Elrond has cared for Frodo for days and nights",
+       "short": "Elrond"
+      },
+      {
+       "type": "moment",
+       "text": "Glóin at the feast, with news of the Dwarves",
+       "short": "Glin"
+      },
+      {
+       "type": "moment",
+       "text": "Elrond removes a splinter from the wound",
+       "short": "Elrond"
+      },
+      {
+       "type": "moment",
+       "text": "Bilbo's questions about home in the Shire",
+       "short": "Bilbos"
+      },
+      {
+       "type": "moment",
+       "text": "Orders not to talk or worry for the day",
+       "short": "Orders"
+      },
+      {
+       "type": "moment",
+       "text": "Frodo's friends waiting for him on the porch",
+       "short": "Frodos"
+      },
+      {
+       "type": "moment",
+       "text": "The Hall of Fire, a quiet room for thinking",
+       "short": "Hall"
+      },
+      {
+       "type": "moment",
+       "text": "Strider hears tidings from Elladan and Elrohir",
+       "short": "Strider"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-council.html",
+   "week": 5,
+   "lesson": 2,
+   "folder": "Week 5/Lesson 2",
+   "title": "The Council",
+   "activities": [
+    {
+     "name": "The Seats",
+     "folder": "Seats",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Elrond"
+      },
+      {
+       "type": "sign",
+       "label": "Frodo"
+      },
+      {
+       "type": "sign",
+       "label": "Erestor"
+      },
+      {
+       "type": "sign",
+       "label": "Bilbo"
+      },
+      {
+       "type": "sign",
+       "label": "Glóin"
+      },
+      {
+       "type": "sign",
+       "label": "Gandalf"
+      },
+      {
+       "type": "sign",
+       "label": "Boromir"
+      },
+      {
+       "type": "sign",
+       "label": "Off the table"
+      },
+      {
+       "type": "moment",
+       "text": "Asks why the Ring should not be used as a weapon",
+       "short": "Asks why"
+      },
+      {
+       "type": "moment",
+       "text": "Asks if Bombadil could keep the Ring where it does no harm",
+       "short": "Asks if"
+      },
+      {
+       "type": "moment",
+       "text": "Says other rings might help, and all strengths should be joined",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Says the Ring must go into the Fire",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Says folly may be a cloak that puts the Enemy out of reckoning",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Offers to finish the affair, and is told his part is over",
+       "short": "Offers"
+      },
+      {
+       "type": "moment",
+       "text": "Says he will carry the Ring, without knowing the road",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Asks for an army to retake Moria",
+       "short": "Asks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-one-who-offers.html",
+   "week": 5,
+   "lesson": 4,
+   "folder": "Week 5/Lesson 4",
+   "title": "The One Who Offers",
+   "activities": [
+    {
+     "name": "The Clock Room, drawn",
+     "folder": "Clock Room",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The doors"
+      },
+      {
+       "type": "moment",
+       "text": "How does Elrond say the people at the Council came to be there?",
+       "short": "doors"
+      },
+      {
+       "type": "sign",
+       "label": "The long table"
+      },
+      {
+       "type": "moment",
+       "text": "In Boromir’s dream, what is he told to seek, and where?",
+       "short": "long"
+      },
+      {
+       "type": "sign",
+       "label": "The tall window"
+      },
+      {
+       "type": "moment",
+       "text": "Elrond tells of the fight at Orodruin as one who was present. What does that tell the Council about his story?",
+       "short": "tall"
+      },
+      {
+       "type": "sign",
+       "label": "The fireplace"
+      },
+      {
+       "type": "moment",
+       "text": "What does Aragorn say the Rangers get in return for guarding simple people?",
+       "short": "fireplac"
+      },
+      {
+       "type": "sign",
+       "label": "The far doors"
+      },
+      {
+       "type": "moment",
+       "text": "What does Elrond say to Sam when Sam jumps up from his corner?",
+       "short": "far"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-ring-goes-south.html",
+   "week": 6,
+   "lesson": 1,
+   "folder": "Week 6/Lesson 1",
+   "title": "The Ring Goes South",
+   "activities": [
+    {
+     "name": "Who Goes, and Why",
+     "folder": "Goes Why",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Carrying the task"
+      },
+      {
+       "type": "sign",
+       "label": "Speaking for a people"
+      },
+      {
+       "type": "sign",
+       "label": "Goes for his own reasons"
+      },
+      {
+       "type": "sign",
+       "label": "Not in the Company"
+      },
+      {
+       "type": "moment",
+       "text": "Says he still holds to his word to bear the Ring",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Is given a heavy charge, perhaps the last of his labours",
+       "short": "given"
+      },
+      {
+       "type": "moment",
+       "text": "Is to go with Frodo as his faithful servant",
+       "short": "go Frodo"
+      },
+      {
+       "type": "moment",
+       "text": "Is named to speak for the Elves",
+       "short": "named"
+      },
+      {
+       "type": "moment",
+       "text": "Is named to speak for the Dwarves",
+       "short": "named"
+      },
+      {
+       "type": "moment",
+       "text": "Is named to speak for Men, because Isildur's Ring is his close concern",
+       "short": "named"
+      },
+      {
+       "type": "moment",
+       "text": "Joins because his road lies with the Company's for many miles",
+       "short": "Joins"
+      },
+      {
+       "type": "moment",
+       "text": "Goes because he will follow whether he is allowed or not",
+       "short": "Goes"
+      },
+      {
+       "type": "moment",
+       "text": "Glorfindel is chosen to go, as an Elf-lord of Elrond's house",
+       "short": "Glorfind"
+      },
+      {
+       "type": "moment",
+       "text": "Elrond's sons walk with the Company as its guides",
+       "short": "Elronds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-a-journey-in-the-dark.html",
+   "week": 6,
+   "lesson": 2,
+   "folder": "Week 6/Lesson 2",
+   "title": "A Journey in the Dark",
+   "activities": [
+    {
+     "name": "Choices on the Way",
+     "folder": "Choices Way",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chooses the way"
+      },
+      {
+       "type": "sign",
+       "label": "Doubts"
+      },
+      {
+       "type": "sign",
+       "label": "Pays the cost"
+      },
+      {
+       "type": "sign",
+       "label": "Not in these chapters"
+      },
+      {
+       "type": "moment",
+       "text": "Gandalf proposes the road under the mountain",
+       "short": "Gandalf"
+      },
+      {
+       "type": "moment",
+       "text": "Gandalf picks the right-hand passage at the three-way arch",
+       "short": "Gandalf"
+      },
+      {
+       "type": "moment",
+       "text": "Aragorn takes the lead after the Bridge breaks",
+       "short": "Aragorn"
+      },
+      {
+       "type": "moment",
+       "text": "Boromir objects, and wants the Company to vote",
+       "short": "Boromir"
+      },
+      {
+       "type": "moment",
+       "text": "Aragorn follows, but warns Gandalf to beware",
+       "short": "Aragorn"
+      },
+      {
+       "type": "moment",
+       "text": "Frodo asks for no vote until morning",
+       "short": "Frodo"
+      },
+      {
+       "type": "moment",
+       "text": "Sam loses Bill the pony",
+       "short": "Sam"
+      },
+      {
+       "type": "moment",
+       "text": "Frodo is struck by a spear inside the Chamber of Mazarbul",
+       "short": "Frodo"
+      },
+      {
+       "type": "moment",
+       "text": "Gandalf falls from the Bridge",
+       "short": "Gandalf"
+      },
+      {
+       "type": "moment",
+       "text": "Legolas leads the Company through the dark",
+       "short": "Legolas"
+      },
+      {
+       "type": "moment",
+       "text": "The Company votes, and Boromir wins",
+       "short": "Company"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-bridge.html",
+   "week": 6,
+   "lesson": 4,
+   "folder": "Week 6/Lesson 4",
+   "title": "The Bridge",
+   "activities": [
+    {
+     "name": "Documented, inferred or invented",
+     "folder": "Documented",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Documented"
+      },
+      {
+       "type": "sign",
+       "label": "Inferred"
+      },
+      {
+       "type": "sign",
+       "label": "Invented"
+      },
+      {
+       "type": "moment",
+       "text": "Tolkien was sent to France in June 1916, for the start of the Somme offensive.",
+       "short": "Tolkien"
+      },
+      {
+       "type": "moment",
+       "text": "Because he qualified as a signalling officer, he probably knew how messages were sent by flag and by field telephone.",
+       "short": "Because"
+      },
+      {
+       "type": "moment",
+       "text": "Tolkien taught the men of his signals post to send messages by whistling.",
+       "short": "Tolkien"
+      },
+      {
+       "type": "moment",
+       "text": "Tolkien had trench fever in October 1916 and was sent home in November.",
+       "short": "Tolkien"
+      },
+      {
+       "type": "moment",
+       "text": "Tolkien began writing The Lord of the Rings in a signals dugout in 1916.",
+       "short": "Tolkien"
+      },
+      {
+       "type": "moment",
+       "text": "With two of his three school friends from the T.C.B.S. group dead by the end of 1916, he probably felt the loss that year.",
+       "short": "two"
+      },
+      {
+       "type": "moment",
+       "text": "Rob Gilson, one of Tolkien’s school friends, was killed on the first day of the Somme.",
+       "short": "Rob"
+      }
+     ]
+    },
+    {
+     "name": "A signals dugout, drawn",
+     "folder": "signals dugout",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The steps down"
+      },
+      {
+       "type": "moment",
+       "text": "How many steps do the Company count on the stairway behind the doors?",
+       "short": "steps"
+      },
+      {
+       "type": "sign",
+       "label": "The switchboard"
+      },
+      {
+       "type": "moment",
+       "text": "What does Elrond say about the messages he will send?",
+       "short": "switchbo"
+      },
+      {
+       "type": "sign",
+       "label": "The field telephone"
+      },
+      {
+       "type": "moment",
+       "text": "After Pippin lets his stone fall down the shaft, what does the Company hear?",
+       "short": "field"
+      },
+      {
+       "type": "sign",
+       "label": "The cable drums"
+      },
+      {
+       "type": "moment",
+       "text": "Why does Gandalf say a Dwarf will be a help in the old halls under the mountain?",
+       "short": "cable"
+      },
+      {
+       "type": "sign",
+       "label": "The message pad"
+      },
+      {
+       "type": "moment",
+       "text": "When the drums start in the chamber, what does Gandalf want done with the east door?",
+       "short": "message"
+      },
+      {
+       "type": "sign",
+       "label": "The entrance"
+      },
+      {
+       "type": "moment",
+       "text": "After they left the pass, why had Gandalf led the Company south and not back to where they started?",
+       "short": "entrance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-lothlorien.html",
+   "week": 7,
+   "lesson": 1,
+   "folder": "Week 7/Lesson 1",
+   "title": "Lothlórien",
+   "activities": [
+    {
+     "name": "From the Dale to the Mound",
+     "folder": "Dale Mound",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The dale"
+      },
+      {
+       "type": "sign",
+       "label": "The dell"
+      },
+      {
+       "type": "sign",
+       "label": "The tree"
+      },
+      {
+       "type": "sign",
+       "label": "The first day"
+      },
+      {
+       "type": "sign",
+       "label": "The second day"
+      },
+      {
+       "type": "sign",
+       "label": "Not in this chapter"
+      },
+      {
+       "type": "moment",
+       "text": "Aragorn tells the Company to stop weeping and get on with the road",
+       "short": "Aragorn"
+      },
+      {
+       "type": "moment",
+       "text": "Gimli stoops over a dark lake beside a broken column",
+       "short": "Gimli"
+      },
+      {
+       "type": "moment",
+       "text": "Aragorn tends Sam's cut, and finds the silver coat under Frodo's jacket",
+       "short": "Aragorn"
+      },
+      {
+       "type": "moment",
+       "text": "Legolas sings of a lost Elf-maiden, then breaks off",
+       "short": "Legolas"
+      },
+      {
+       "type": "moment",
+       "text": "A voice in the tree-shadows gives Legolas a sharp order, and he drops to the ground",
+       "short": "voice"
+      },
+      {
+       "type": "moment",
+       "text": "Frodo wakes and hears many feet pass below the platform",
+       "short": "Frodo"
+      },
+      {
+       "type": "moment",
+       "text": "Haldir stretches ropes over a swift river, and the Company crosses on them",
+       "short": "Haldir"
+      },
+      {
+       "type": "moment",
+       "text": "The Company sleeps on the ground, since with their eyes bound they cannot climb",
+       "short": "Company"
+      },
+      {
+       "type": "moment",
+       "text": "Word comes that every one of the Company may take off the blindfold",
+       "short": "Word"
+      },
+      {
+       "type": "moment",
+       "text": "The Company climbs a green mound ringed by two circles of trees",
+       "short": "Company"
+      },
+      {
+       "type": "moment",
+       "text": "Legolas sings the song of the lost maiden to its last verse",
+       "short": "Legolas"
+      },
+      {
+       "type": "moment",
+       "text": "The Company reaches the Elves' city and meets the Lord and Lady",
+       "short": "Company"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-mirror-of-galadriel.html",
+   "week": 7,
+   "lesson": 2,
+   "folder": "Week 7/Lesson 2",
+   "title": "The Mirror of Galadriel",
+   "activities": [
+    {
+     "name": "Who Is Shown What",
+     "folder": "Shown",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sam"
+      },
+      {
+       "type": "sign",
+       "label": "Frodo"
+      },
+      {
+       "type": "sign",
+       "label": "Boromir"
+      },
+      {
+       "type": "sign",
+       "label": "The Lady"
+      },
+      {
+       "type": "sign",
+       "label": "Gimli"
+      },
+      {
+       "type": "sign",
+       "label": "Not in this chapter"
+      },
+      {
+       "type": "moment",
+       "text": "Feels as if asked what he would do with a chance to fly home to a garden",
+       "short": "Feels if"
+      },
+      {
+       "type": "moment",
+       "text": "Looks in the Mirror and sees trees cut down and a red-brick building where the mill stood",
+       "short": "Looks"
+      },
+      {
+       "type": "moment",
+       "text": "Keeps what came into his mind to himself, though Boromir presses him",
+       "short": "Keeps"
+      },
+      {
+       "type": "moment",
+       "text": "Looks in the Mirror and sees a single Eye grow until it nearly fills the water",
+       "short": "Looks"
+      },
+      {
+       "type": "moment",
+       "text": "Says he will give the Lady the One Ring if she asks for it",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Says the Lady may have been testing them or tempting them, and does not say what she offered him",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Presses Frodo with questions, and says he does not trust the Lady’s purposes",
+       "short": "Presses"
+      },
+      {
+       "type": "moment",
+       "text": "Warns that the Mirror is a dangerous guide of deeds, since not all it shows has come to pass",
+       "short": "Warns"
+      },
+      {
+       "type": "moment",
+       "text": "Says she has desired the Ring, does not take it, and says she has passed the test",
+       "short": "Says has"
+      },
+      {
+       "type": "moment",
+       "text": "Feels that his choice would stay secret, known only to himself",
+       "short": "Feels"
+      },
+      {
+       "type": "moment",
+       "text": "Bows, and puts the Lady above any gem in the ground",
+       "short": "Bows"
+      },
+      {
+       "type": "moment",
+       "text": "Merry looks in the Mirror and sees the hills of the Shire",
+       "short": "Merry"
+      },
+      {
+       "type": "moment",
+       "text": "Aragorn tells the others what he felt when the Lady looked at him",
+       "short": "Aragorn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-what-makes-a-hero.html",
+   "week": 7,
+   "lesson": 4,
+   "folder": "Week 7/Lesson 4",
+   "title": "What Makes a Hero?",
+   "activities": [
+    {
+     "name": "Plato's Cave",
+     "folder": "Platos Cave",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The wall of shadows"
+      },
+      {
+       "type": "moment",
+       "text": "The prisoners take the shadows for everything there is. In Chapter 6, Boromir warns that few come out of the Golden Wood. What does his warning rest on?",
+       "short": "wall"
+      },
+      {
+       "type": "sign",
+       "label": "The prisoners' bench"
+      },
+      {
+       "type": "moment",
+       "text": "The prisoners have never turned their heads. In Chapter 6, Merry tells Haldir he has never left the Shire before. What does he say about how he would have felt if he had known what the wider world was like?",
+       "short": "prisoner"
+      },
+      {
+       "type": "sign",
+       "label": "The low wall and the fire"
+      },
+      {
+       "type": "moment",
+       "text": "Behind the prisoners, people carry things along the wall and the prisoners never see them. In Chapter 6, who does work for the Company that the Company never sees?",
+       "short": "low wall"
+      },
+      {
+       "type": "sign",
+       "label": "The mouth and the sun"
+      },
+      {
+       "type": "moment",
+       "text": "The freed man sees the sun itself, and the shadows look different after it. On the mound in Chapter 6, what does Haldir say can be seen from the high place?",
+       "short": "mouth"
+      },
+      {
+       "type": "sign",
+       "label": "The way back down"
+      },
+      {
+       "type": "moment",
+       "text": "The man who comes back down is laughed at by those who stayed in the dark. In Chapter 7 Sam loves the Golden Wood, yet he says it is time to go on. What reason does he give?",
+       "short": "way back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-the-gifts-and-the-river.html",
+   "week": 8,
+   "lesson": 1,
+   "folder": "Week 8/Lesson 1",
+   "title": "The Gifts and the River",
+   "activities": [
+    {
+     "name": "Who Is Given What",
+     "folder": "Given",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Aragorn"
+      },
+      {
+       "type": "sign",
+       "label": "Boromir"
+      },
+      {
+       "type": "sign",
+       "label": "Merry, Pippin"
+      },
+      {
+       "type": "sign",
+       "label": "Legolas"
+      },
+      {
+       "type": "sign",
+       "label": "Sam"
+      },
+      {
+       "type": "sign",
+       "label": "Gimli"
+      },
+      {
+       "type": "sign",
+       "label": "Frodo"
+      },
+      {
+       "type": "sign",
+       "label": "Not given in this chapter"
+      },
+      {
+       "type": "moment",
+       "text": "A sheath shaped for his own sword, and a green stone in a silver brooch",
+       "short": "sheath"
+      },
+      {
+       "type": "moment",
+       "text": "A belt of gold",
+       "short": "belt"
+      },
+      {
+       "type": "moment",
+       "text": "A pair of small silver belts, fastened with golden flowers",
+       "short": "pair"
+      },
+      {
+       "type": "moment",
+       "text": "A longer, stouter bow, with a quiver of arrows",
+       "short": "longer"
+      },
+      {
+       "type": "moment",
+       "text": "A small grey wooden box, plain, with earth inside",
+       "short": "small"
+      },
+      {
+       "type": "moment",
+       "text": "Three golden hairs from her head",
+       "short": "Three"
+      },
+      {
+       "type": "moment",
+       "text": "A small crystal phial that holds a light",
+       "short": "small"
+      },
+      {
+       "type": "moment",
+       "text": "A new sword for Frodo",
+       "short": "new"
+      },
+      {
+       "type": "moment",
+       "text": "A harp for Legolas",
+       "short": "harp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-boromir.html",
+   "week": 8,
+   "lesson": 2,
+   "folder": "Week 8/Lesson 2",
+   "title": "Boromir",
+   "activities": [
+    {
+     "name": "What Boromir Says, Step by Step",
+     "folder": "Boromir Says",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Kind words"
+      },
+      {
+       "type": "sign",
+       "label": "The Ring"
+      },
+      {
+       "type": "sign",
+       "label": "His plan"
+      },
+      {
+       "type": "sign",
+       "label": "The asking"
+      },
+      {
+       "type": "sign",
+       "label": "The break"
+      },
+      {
+       "type": "sign",
+       "label": "Not in this chapter"
+      },
+      {
+       "type": "moment",
+       "text": "Says he feared for Frodo alone on the hill, and smiles",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Says a crowd only debates, but two together might find wisdom",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Calls the Ring a small thing for so much fear, and asks to see it",
+       "short": "Calls"
+      },
+      {
+       "type": "moment",
+       "text": "Says he does not mind that it stays hidden, but asks to speak of it",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Says his city has stood firm, and wants only strength to defend itself",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Says it is mad to leave the Enemy's own power unused against him",
+       "short": "Says mad"
+      },
+      {
+       "type": "moment",
+       "text": "Calls the plan to send a halfling into Mordor folly, and pictures a great leader",
+       "short": "Calls"
+      },
+      {
+       "type": "moment",
+       "text": "Urges Frodo to go with him to his city, with a trembling hand on his shoulder",
+       "short": "Urges"
+      },
+      {
+       "type": "moment",
+       "text": "Promises he does not want to keep the Ring, and asks Frodo to lend it",
+       "short": "Promises"
+      },
+      {
+       "type": "moment",
+       "text": "Says the Ring should have been his, and tells Frodo to give it over",
+       "short": "Says"
+      },
+      {
+       "type": "moment",
+       "text": "Leaps at Frodo, his face changed",
+       "short": "Leaps"
+      },
+      {
+       "type": "moment",
+       "text": "Curses, falls, weeps, and calls Frodo back",
+       "short": "Curses"
+      },
+      {
+       "type": "moment",
+       "text": "Takes the Ring from Frodo by force",
+       "short": "Takes"
+      },
+      {
+       "type": "moment",
+       "text": "Tells the others every word he said to Frodo",
+       "short": "Tells"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-the-breaking.html",
+   "week": 8,
+   "lesson": 4,
+   "folder": "Week 8/Lesson 4",
+   "title": "The Breaking",
+   "activities": [
+    {
+     "name": "A Thames landing stage, drawn",
+     "folder": "Thames landing",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The boathouse"
+      },
+      {
+       "type": "moment",
+       "text": "How is each of the Elvish cloaks fastened at the neck?",
+       "short": "boathous"
+      },
+      {
+       "type": "sign",
+       "label": "The moored boat"
+      },
+      {
+       "type": "moment",
+       "text": "How many coils of rope do the Elves put in each of the boats?",
+       "short": "moored"
+      },
+      {
+       "type": "sign",
+       "label": "The oar rack"
+      },
+      {
+       "type": "moment",
+       "text": "On the eighth night, who keeps watch in the leading boat?",
+       "short": "oar rack"
+      },
+      {
+       "type": "sign",
+       "label": "The landing steps"
+      },
+      {
+       "type": "moment",
+       "text": "What grows round the grassy place where Frodo sits down, and what stands in the middle of it?",
+       "short": "landing"
+      },
+      {
+       "type": "sign",
+       "label": "The far bank"
+      },
+      {
+       "type": "moment",
+       "text": "What colour are the great swans that fly over the travellers?",
+       "short": "far bank"
+      },
+      {
+       "type": "sign",
+       "label": "Where the river divides"
+      },
+      {
+       "type": "moment",
+       "text": "Before Sam and Frodo set off together, what does Sam grab besides his pack?",
+       "short": "Where"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "itw5-the-turn-of-the-quarter.html",
+   "week": 2,
+   "lesson": 5,
+   "folder": "Week 2/Lesson 5",
+   "title": "The Turn of the Quarter",
+   "activities": [
+    {
+     "name": "Choose Your World",
+     "folder": "Choose Your",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "w-kurukshetra",
+       "label": "Kurukshetra, Arjuna's India",
+       "credit": "Picture: Folio from a Razmnama, ca. 1616–17. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-buddha",
+       "label": "The Buddha's India",
+       "credit": "Picture: Buddha Preaching, Thailand, 8th–early 9th century. Made in Thailand, many centuries after this world, as an image of the Buddha. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-lu",
+       "label": "Lu in the Spring and Autumn period",
+       "credit": "Picture: Life of Confucius, printed books, Qing dynasty. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-athens",
+       "label": "Athens of Socrates and Aristotle",
+       "credit": "Picture: Church, The Parthenon, 1871. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-galilee",
+       "label": "Galilee and Judea",
+       "credit": "Picture: Breenbergh, The Preaching of John the Baptist, 1634. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-rome",
+       "label": "Rome and the Danube camps, 170s",
+       "credit": "Picture: Silver denarius of Marcus Aurelius, 176–177 CE. A coin struck in this world's own decade. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-mecca",
+       "label": "Mecca and Medina",
+       "credit": "Picture: Folio from a Qur'an manuscript, late 9th–early 10th century. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-geneva",
+       "label": "Geneva, Ingolstadt, and the Arctic, 1790s",
+       "credit": "Picture: View of Vevey on Lake Geneva, 19th century. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-concord",
+       "label": "Concord, 1841",
+       "credit": "Picture: a New England village street in the early 1840s. AI-generated image, not a real view of Concord. The people are not real people."
+      },
+      {
+       "type": "picture",
+       "img": "w-nietzsche",
+       "label": "Nietzsche's Europe, 1880s",
+       "credit": "Picture: Hodler, The Dream of the Shepherd, 1896. A painting chosen to suggest this world, not a picture of it. The Metropolitan Museum of Art, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "w-prague",
+       "label": "Prague, 1912–1915",
+       "credit": "Picture: Redouté, A Stag Beetle. A painting chosen to suggest this world, not a picture of it. The Metropolitan Museum of Art, public domain."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

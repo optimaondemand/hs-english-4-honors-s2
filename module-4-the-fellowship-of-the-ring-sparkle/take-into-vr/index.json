@@ -1,0 +1,2684 @@
+{
+ "version": 1,
+ "module": "The Fellowship of the Ring",
+ "made": "2026-12-10",
+ "lessons": [
+  {
+   "page": "w1-lesson1-an-ordinary-hobbit.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "An Ordinary Hobbit",
+   "folder": "Week 1/Lesson 1",
+   "combined": {
+    "path": "Week 1/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 36704
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1/They Value/01 - Sign - What hobbits value.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/01 - Sign - What hobbits value.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "What hobbits value",
+     "bytes": 19776
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/02 - Sign - What they have stopped.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/02 - Sign - What they have stopped.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "What they have stopped",
+     "bytes": 19438
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/03 - Moment 1 - Parties.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/03 - Moment 1 - Parties.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "Parties, and giving presents at them",
+     "bytes": 19430
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/04 - Moment 2 - Good.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/04 - Moment 2 - Good.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "Good farmland, tilled and tidy",
+     "bytes": 19316
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/05 - Moment 3 - Eating.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/05 - Moment 3 - Eating.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "Eating often, and well",
+     "bytes": 18662
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/06 - Moment 4 - Family.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/06 - Moment 4 - Family.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "Family histories, kept with care",
+     "bytes": 19651
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/07 - Moment 5 - people.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/07 - Moment 5 - people.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "The people who guard the long peace",
+     "bytes": 19112
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/08 - Moment 6 - Reports.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/08 - Moment 6 - Reports.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "Reports of strange creatures near the borders",
+     "bytes": 19021
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/09 - Moment 7 - world.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/09 - Moment 7 - world.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "The world beyond the Shire",
+     "bytes": 18703
+    },
+    {
+     "path": "Week 1/Lesson 1/They Value/10 - Moment 8 - old.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/They Value/10 - Moment 8 - old.jpg",
+     "activity": "What They Value, What They Forget",
+     "label": "What the old weapons on their walls were made for",
+     "bytes": 19009
+    },
+    {
+     "path": "Week 1/Lesson 1/Finding Party/01 - Moment 1 - Bilbo.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/Finding Party/01 - Moment 1 - Bilbo.jpg",
+     "activity": "From the Finding to the Party",
+     "label": "Bilbo adopts Frodo as his heir, twelve years before the party",
+     "bytes": 19136
+    },
+    {
+     "path": "Week 1/Lesson 1/Finding Party/02 - Moment 2 - Bilbo.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/Finding Party/02 - Moment 2 - Bilbo.jpg",
+     "activity": "From the Finding to the Party",
+     "label": "Bilbo finds a ring, and wins a riddle-game against its owner",
+     "bytes": 19471
+    },
+    {
+     "path": "Week 1/Lesson 1/Finding Party/03 - Moment 3 - Bilbo.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/Finding Party/03 - Moment 3 - Bilbo.jpg",
+     "activity": "From the Finding to the Party",
+     "label": "Bilbo leaves Bag End and Frodo keeps the ring",
+     "bytes": 19605
+    },
+    {
+     "path": "Week 1/Lesson 1/Finding Party/04 - Moment 4 - Bilbo.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/Finding Party/04 - Moment 4 - Bilbo.jpg",
+     "activity": "From the Finding to the Party",
+     "label": "Bilbo comes home to Bag End, in S.R. 1342",
+     "bytes": 20910
+    },
+    {
+     "path": "Week 1/Lesson 1/Finding Party/05 - Moment 5 - Bilbos.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1/Finding Party/05 - Moment 5 - Bilbos.jpg",
+     "activity": "From the Finding to the Party",
+     "label": "Bilbo’s 111th birthday party, in S.R. 1401",
+     "bytes": 19921
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-shadow-of-the-past.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Shadow of the Past",
+   "folder": "Week 1/Lesson 2",
+   "combined": {
+    "path": "Week 1/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 26452
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2/Made Gollum/01 - Moment 1 - family.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2/Made Gollum/01 - Moment 1 - family.jpg",
+     "activity": "What Made Gollum?",
+     "label": "His family shuns him, and his grandmother turns him out",
+     "bytes": 19157
+    },
+    {
+     "path": "Week 1/Lesson 2/Made Gollum/02 - Moment 2 - strangle.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2/Made Gollum/02 - Moment 2 - strangle.jpg",
+     "activity": "What Made Gollum?",
+     "label": "He strangles Déagol and takes the ring",
+     "bytes": 18843
+    },
+    {
+     "path": "Week 1/Lesson 2/Made Gollum/03 - Moment 3 - black.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2/Made Gollum/03 - Moment 3 - black.jpg",
+     "activity": "What Made Gollum?",
+     "label": "In the black dark, the ring eats at his mind",
+     "bytes": 19525
+    },
+    {
+     "path": "Week 1/Lesson 2/Made Gollum/04 - Moment 4 - sees.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2/Made Gollum/04 - Moment 4 - sees.jpg",
+     "activity": "What Made Gollum?",
+     "label": "He sees the ring and wants it",
+     "bytes": 17717
+    },
+    {
+     "path": "Week 1/Lesson 2/Made Gollum/05 - Moment 5 - wanders.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2/Made Gollum/05 - Moment 5 - wanders.jpg",
+     "activity": "What Made Gollum?",
+     "label": "He wanders up the river and hides under the mountains",
+     "bytes": 19052
+    },
+    {
+     "path": "Week 1/Lesson 2/Made Gollum/06 - Moment 6 - uses.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2/Made Gollum/06 - Moment 6 - uses.jpg",
+     "activity": "What Made Gollum?",
+     "label": "He uses it to learn secrets and puts them to crooked uses",
+     "bytes": 19069
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-ring-of-gyges.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Ring of Gyges",
+   "folder": "Week 1/Lesson 4",
+   "combined": {
+    "path": "Week 1/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 41585
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4/Two Rings/01 - Sign - The same in both.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/01 - Sign - The same in both.jpg",
+     "activity": "Two Rings",
+     "label": "The same in both",
+     "bytes": 17478
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/02 - Sign - Different.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/02 - Sign - Different.jpg",
+     "activity": "Two Rings",
+     "label": "Different",
+     "bytes": 16778
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/03 - Moment 1 - place.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/03 - Moment 1 - place.jpg",
+     "activity": "Two Rings",
+     "label": "The place where the ring is found",
+     "bytes": 18248
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/04 - Moment 2 - wearer.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/04 - Moment 2 - wearer.jpg",
+     "activity": "Two Rings",
+     "label": "The wearer can be hidden from sight",
+     "bytes": 18739
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/05 - Moment 3 - man.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/05 - Moment 3 - man.jpg",
+     "activity": "Two Rings",
+     "label": "What the man who takes it does with it",
+     "bytes": 19022
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/06 - Moment 4 - When.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/06 - Moment 4 - When.jpg",
+     "activity": "Two Rings",
+     "label": "When the killing comes",
+     "bytes": 18302
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/07 - Moment 5 - Whether.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/07 - Moment 5 - Whether.jpg",
+     "activity": "Two Rings",
+     "label": "Whether the story gives the ring a will of its own",
+     "bytes": 18235
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/08 - Moment 6 - finder.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/08 - Moment 6 - finder.jpg",
+     "activity": "Two Rings",
+     "label": "The finder did not make the ring",
+     "bytes": 18638
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/09 - Moment 7 - finder.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/09 - Moment 7 - finder.jpg",
+     "activity": "Two Rings",
+     "label": "The finder comes upon it by chance",
+     "bytes": 19060
+    },
+    {
+     "path": "Week 1/Lesson 4/Two Rings/10 - Moment 8 - Both.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Two Rings/10 - Moment 8 - Both.jpg",
+     "activity": "Two Rings",
+     "label": "Both rings are made of gold",
+     "bytes": 18295
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/01 - Sign - The pasture in the storm.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/01 - Sign - The pasture in the storm.jpg",
+     "activity": "The Story of Gyges",
+     "label": "The pasture in the storm",
+     "bytes": 17820
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/02 - Moment 1 - pasture.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/02 - Moment 1 - pasture.jpg",
+     "activity": "The Story of Gyges",
+     "label": "In the story Gyges is a shepherd in the king’s service, not a known villain. Why does that suit Glaucon’s test?",
+     "bytes": 20380
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/03 - Sign - The opening in the earth.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/03 - Sign - The opening in the earth.jpg",
+     "activity": "The Story of Gyges",
+     "label": "The opening in the earth",
+     "bytes": 16994
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/04 - Moment 2 - opening.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/04 - Moment 2 - opening.jpg",
+     "activity": "The Story of Gyges",
+     "label": "Gyges was feeding his flock when the earth opened. What does that say about how he came to the ring?",
+     "bytes": 20364
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/05 - Sign - The bronze horse.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/05 - Sign - The bronze horse.jpg",
+     "activity": "The Story of Gyges",
+     "label": "The bronze horse",
+     "bytes": 17160
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/06 - Moment 3 - bronze.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/06 - Moment 3 - bronze.jpg",
+     "activity": "The Story of Gyges",
+     "label": "Gyges looks in at the doors of the horse. What does he take with him when he climbs out?",
+     "bytes": 20518
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/07 - Sign - The shepherds' meeting.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/07 - Sign - The shepherds' meeting.jpg",
+     "activity": "The Story of Gyges",
+     "label": "The shepherds' meeting",
+     "bytes": 17514
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/08 - Moment 4 - shepherd.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/08 - Moment 4 - shepherd.jpg",
+     "activity": "The Story of Gyges",
+     "label": "Gyges turns the collet of the ring inward in front of the other shepherds. What do they do?",
+     "bytes": 19076
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/09 - Sign - The road to the court.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/09 - Sign - The road to the court.jpg",
+     "activity": "The Story of Gyges",
+     "label": "The road to the court",
+     "bytes": 17987
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/10 - Moment 5 - road.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/10 - Moment 5 - road.jpg",
+     "activity": "The Story of Gyges",
+     "label": "Gyges uses the ring to get himself sent to the king. What does Glaucon want this to show?",
+     "bytes": 20166
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/11 - Sign - Socrates answers.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/11 - Sign - Socrates answers.jpg",
+     "activity": "The Story of Gyges",
+     "label": "Socrates answers",
+     "bytes": 17275
+    },
+    {
+     "path": "Week 1/Lesson 4/Story Gyges/12 - Moment 6 - Socrates.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4/Story Gyges/12 - Moment 6 - Socrates.jpg",
+     "activity": "The Story of Gyges",
+     "label": "Socrates adds the helmet of Hades. Why add a second way to be unseen?",
+     "bytes": 20335
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-leaving-home.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Leaving Home",
+   "folder": "Week 2/Lesson 1",
+   "combined": {
+    "path": "Week 2/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 33917
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/01 - Sign - The same in both.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/01 - Sign - The same in both.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "The same in both",
+     "bytes": 18399
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/02 - Sign - Different.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/02 - Sign - Different.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "Different",
+     "bytes": 18599
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/03 - Moment 1 - How each.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/03 - Moment 1 - How each.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "How each one feels about going",
+     "bytes": 18395
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/04 - Moment 2 - How each.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/04 - Moment 2 - How each.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "How each one gets out of the garden",
+     "bytes": 18713
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/05 - Moment 3 - neighbor.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/05 - Moment 3 - neighbor.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "What the neighbors are told",
+     "bytes": 19062
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/06 - Moment 4 - Neither.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/06 - Moment 4 - Neither.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "Neither one sets out alone",
+     "bytes": 18040
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/07 - Moment 5 - carries.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/07 - Moment 5 - carries.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "Who carries the Ring out of the door",
+     "bytes": 19330
+    },
+    {
+     "path": "Week 2/Lesson 1/Two Ways Leave/08 - Moment 6 - friend.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Two Ways Leave/08 - Moment 6 - friend.jpg",
+     "activity": "Two Ways to Leave",
+     "label": "A friend who knows the plan beforehand",
+     "bytes": 18957
+    },
+    {
+     "path": "Week 2/Lesson 1/Order Leaving/01 - Moment 1 - Gandalf.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Order Leaving/01 - Moment 1 - Gandalf.jpg",
+     "activity": "The Order of the Leaving",
+     "label": "Gandalf goes south for news and does not come back in time",
+     "bytes": 19893
+    },
+    {
+     "path": "Week 2/Lesson 1/Order Leaving/02 - Moment 2 - Gandalf.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Order Leaving/02 - Moment 2 - Gandalf.jpg",
+     "activity": "The Order of the Leaving",
+     "label": "Gandalf says Frodo should go quietly and soon",
+     "bytes": 19624
+    },
+    {
+     "path": "Week 2/Lesson 1/Order Leaving/03 - Moment 3 - Frodo.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Order Leaving/03 - Moment 3 - Frodo.jpg",
+     "activity": "The Order of the Leaving",
+     "label": "Frodo gives Sam the key and the three hobbits slip away across the fields",
+     "bytes": 20227
+    },
+    {
+     "path": "Week 2/Lesson 1/Order Leaving/04 - Moment 4 - Shire.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Order Leaving/04 - Moment 4 - Shire.jpg",
+     "activity": "The Order of the Leaving",
+     "label": "The Shire hears that Frodo has sold Bag End to the Sackville-Bagginses",
+     "bytes": 19874
+    },
+    {
+     "path": "Week 2/Lesson 1/Order Leaving/05 - Moment 5 - Frodo.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1/Order Leaving/05 - Moment 5 - Frodo.jpg",
+     "activity": "The Order of the Leaving",
+     "label": "Frodo gives a small farewell dinner and still no Gandalf comes",
+     "bytes": 18561
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-seen-only-as-what-you-carry.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Seen Only as What You Carry",
+   "folder": "Week 2/Lesson 2",
+   "combined": {
+    "path": "Week 2/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 34052
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2/Three Ways/01 - Sign - The Rider.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/01 - Sign - The Rider.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "The Rider",
+     "bytes": 19365
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/02 - Sign - Farmer Maggot.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/02 - Sign - Farmer Maggot.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Farmer Maggot",
+     "bytes": 19856
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/03 - Sign - His friends.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/03 - Sign - His friends.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "His friends",
+     "bytes": 19373
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/04 - Moment 1 - Remember.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/04 - Moment 1 - Remember.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Remembers him as the boy who took his mushrooms",
+     "bytes": 20065
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/05 - Moment 2 - Knows.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/05 - Moment 2 - Knows.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Knows he is miserable, and will not let him go alone",
+     "bytes": 20646
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/06 - Moment 3 - Asks.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/06 - Moment 3 - Asks.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Asks for the name Baggins and offers gold for news",
+     "bytes": 21056
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/07 - Moment 4 - Feeds.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/07 - Moment 4 - Feeds.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Feeds them, drives them on, and sends a basket",
+     "bytes": 20892
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/08 - Moment 5 - Sways.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/08 - Moment 5 - Sways.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Sways and searches the ground by the river",
+     "bytes": 20223
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/09 - Moment 6 - Has.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/09 - Moment 6 - Has.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Has ponies and supplies ready for the road",
+     "bytes": 19555
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/10 - Moment 7 - Advises.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/10 - Moment 7 - Advises.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Advises him to stay home and keep out of trouble",
+     "bytes": 21045
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/11 - Moment 8 - Never.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/11 - Moment 8 - Never.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Never says a word to Frodo himself",
+     "bytes": 20065
+    },
+    {
+     "path": "Week 2/Lesson 2/Three Ways/12 - Moment 9 - Calls.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2/Three Ways/12 - Moment 9 - Calls.jpg",
+     "activity": "Three Ways of Seeing",
+     "label": "Calls him by a loving name and laughs at his face",
+     "bytes": 20276
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-a-conspiracy-of-friends.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "A Conspiracy of Friends",
+   "folder": "Week 2/Lesson 4",
+   "combined": {
+    "path": "Week 2/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 39738
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4/Two Groups/01 - Sign - The same for both.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/01 - Sign - The same for both.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "The same for both",
+     "bytes": 20367
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/02 - Sign - Different.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/02 - Sign - Different.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "Different",
+     "bytes": 19554
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/03 - Moment 1 - small.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/03 - Moment 1 - small.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "A small group of close friends",
+     "bytes": 18820
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/04 - Moment 2 - Where.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/04 - Moment 2 - Where.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "Where they meet",
+     "bytes": 18999
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/05 - Moment 3 - Why they.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/05 - Moment 3 - Why they.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "Why they meet",
+     "bytes": 19177
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/06 - Moment 4 - How.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/06 - Moment 4 - How.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "How the friends came together",
+     "bytes": 18827
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/07 - Moment 5 - They.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/07 - Moment 5 - They.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "They gather in private, away from others",
+     "bytes": 19108
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/08 - Moment 6 - costs if.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/08 - Moment 6 - costs if.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "What it costs if they are found",
+     "bytes": 18965
+    },
+    {
+     "path": "Week 2/Lesson 4/Two Groups/09 - Moment 7 - Each.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Two Groups/09 - Moment 7 - Each.jpg",
+     "activity": "Two Groups of Friends",
+     "label": "Each friend brings something different",
+     "bytes": 18565
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/01 - Sign - The school library.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/01 - Sign - The school library.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "The school library",
+     "bytes": 19214
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/02 - Moment 1 - school.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/02 - Moment 1 - school.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "How did Merry and Pippin come to know Frodo’s secret?",
+     "bytes": 20216
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/03 - Sign - The street outside.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/03 - Sign - The street outside.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "The street outside",
+     "bytes": 19261
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/04 - Moment 2 - street.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/04 - Moment 2 - street.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "Why does Frodo keep away from the village in Chapter 3?",
+     "bytes": 20727
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/05 - Sign - Tea at Barrow's.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/05 - Sign - Tea at Barrow's.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "Tea at Barrow’s",
+     "bytes": 19097
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/06 - Moment 3 - Tea.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/06 - Moment 3 - Tea.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "What does Farmer Maggot do for the hobbits in Chapter 4?",
+     "bytes": 20244
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/07 - Sign - A table with four cups.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/07 - Sign - A table with four cups.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "A table with four cups",
+     "bytes": 19592
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/08 - Moment 4 - table.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/08 - Moment 4 - table.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "What do Merry and Pippin tell Frodo they will do?",
+     "bytes": 19254
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/09 - Sign - The club's aim.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/09 - Sign - The club's aim.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "The club’s aim",
+     "bytes": 20233
+    },
+    {
+     "path": "Week 2/Lesson 4/Birmingham/10 - Moment 5 - clubs.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4/Birmingham/10 - Moment 5 - clubs.jpg",
+     "activity": "Birmingham, 1911",
+     "label": "What is Fatty Bolger’s part in the plan?",
+     "bytes": 19391
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-old-forest.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Old Forest",
+   "folder": "Week 3/Lesson 1",
+   "combined": {
+    "path": "Week 3/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 29155
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1/Real Wood/01 - Sign - A real wood could do this.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/01 - Sign - A real wood could do this.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "A real wood could do this",
+     "bytes": 18449
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/02 - Sign - Only in the story.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/02 - Sign - Only in the story.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Only in the story",
+     "bytes": 17769
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/03 - Moment 1 - Crowd.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/03 - Moment 1 - Crowd.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Crowd in on a path until the walkers feel shut in",
+     "bytes": 17912
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/04 - Moment 2 - Move so.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/04 - Moment 2 - Move so.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Move so that the path is somewhere else when you look again",
+     "bytes": 18777
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/05 - Moment 3 - Drop.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/05 - Moment 3 - Drop.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Drop a heavy branch with a crash just behind a traveler",
+     "bytes": 19228
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/06 - Moment 4 - Pass.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/06 - Moment 4 - Pass.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Pass news to one another after dark, in a language of their own",
+     "bytes": 18010
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/07 - Moment 5 - Let.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/07 - Moment 5 - Let.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Let a faint path fade out under the trees",
+     "bytes": 17519
+    },
+    {
+     "path": "Week 3/Lesson 1/Real Wood/08 - Moment 6 - Sing.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1/Real Wood/08 - Moment 6 - Sing.jpg",
+     "activity": "Real Wood, Story Wood",
+     "label": "Sing the walkers to sleep, then close a crack around them",
+     "bytes": 18675
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-house-of-tom-bombadil.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The House of Tom Bombadil",
+   "folder": "Week 3/Lesson 2",
+   "combined": {
+    "path": "Week 3/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 31096
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2/Give Ask/01 - Sign - What the hosts give.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/01 - Sign - What the hosts give.jpg",
+     "activity": "Give and Ask",
+     "label": "What the hosts give",
+     "bytes": 20271
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/02 - Sign - What the hosts ask.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/02 - Sign - What the hosts ask.jpg",
+     "activity": "Give and Ask",
+     "label": "What the hosts ask",
+     "bytes": 20432
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/03 - Moment 1 - Basins.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/03 - Moment 1 - Basins.jpg",
+     "activity": "Give and Ask",
+     "label": "Basins of hot water, slippers by each bed and a supper laid out",
+     "bytes": 19476
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/04 - Moment 2 - Many.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/04 - Moment 2 - Many.jpg",
+     "activity": "Give and Ask",
+     "label": "Many questions, until Frodo has told his story",
+     "bytes": 19599
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/05 - Moment 3 - Soft.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/05 - Moment 3 - Soft.jpg",
+     "activity": "Give and Ask",
+     "label": "Soft beds, and a promise that the night will be quiet",
+     "bytes": 19755
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/06 - Moment 4 - look.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/06 - Moment 4 - look.jpg",
+     "activity": "Give and Ask",
+     "label": "A look at the Ring",
+     "bytes": 19131
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/07 - Moment 5 - rhyme.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/07 - Moment 5 - rhyme.jpg",
+     "activity": "Give and Ask",
+     "label": "A rhyme to sing in danger, and the way north",
+     "bytes": 19691
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/08 - Moment 6 - guests.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/08 - Moment 6 - guests.jpg",
+     "activity": "Give and Ask",
+     "label": "That the guests sit quiet and rest while the hosts clear the table",
+     "bytes": 19345
+    },
+    {
+     "path": "Week 3/Lesson 2/Give Ask/09 - Moment 7 - dagger.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2/Give Ask/09 - Moment 7 - dagger.jpg",
+     "activity": "Give and Ask",
+     "label": "A dagger for each hobbit from the barrow treasure",
+     "bytes": 18957
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-barrow-downs.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "The Barrow-downs",
+   "folder": "Week 3/Lesson 4",
+   "combined": {
+    "path": "Week 3/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 33625
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4/Waylands/01 - Sign - The older mound.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/01 - Sign - The older mound.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "The older mound",
+     "bytes": 20003
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/02 - Moment 1 - older.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/02 - Moment 1 - older.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "What does Tom advise the hobbits to do if they go near a barrow?",
+     "bytes": 19638
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/03 - Sign - The great stones.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/03 - Sign - The great stones.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "The great stones",
+     "bytes": 19168
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/04 - Moment 2 - great.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/04 - Moment 2 - great.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "What does Tom give each of the hobbits from the mound?",
+     "bytes": 19897
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/05 - Sign - The long mound.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/05 - Sign - The long mound.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "The long mound",
+     "bytes": 20003
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/06 - Moment 3 - long.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/06 - Moment 3 - long.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "What happens when Frodo hurries ahead through the fog?",
+     "bytes": 18715
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/07 - Sign - The view over the Vale.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/07 - Sign - The view over the Vale.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "The view over the Vale",
+     "bytes": 19759
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/08 - Moment 4 - view.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/08 - Moment 4 - view.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "From the hill-top, which way do the Barrow-downs lie?",
+     "bytes": 18949
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/09 - Sign - The standing stone.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/09 - Sign - The standing stone.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "The standing stone",
+     "bytes": 19167
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/10 - Moment 5 - standing.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/10 - Moment 5 - standing.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "What happens while the hobbits lie in the sun by the stone?",
+     "bytes": 19444
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/11 - Sign - The post by the track.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/11 - Sign - The post by the track.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "The post by the track",
+     "bytes": 20646
+    },
+    {
+     "path": "Week 3/Lesson 4/Waylands/12 - Moment 6 - post.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4/Waylands/12 - Moment 6 - post.jpg",
+     "activity": "Wayland’s Smithy, drawn",
+     "label": "What does Tom bring back with the hobbits’ own ponies?",
+     "bytes": 19631
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-prancing-pony.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "At the Prancing Pony",
+   "folder": "Week 4/Lesson 1",
+   "combined": {
+    "path": "Week 4/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 30218
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/01 - Sign - Signs of welcome.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/01 - Sign - Signs of welcome.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "Signs of welcome",
+     "bytes": 19893
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/02 - Sign - Signs of danger.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/02 - Sign - Signs of danger.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "Signs of danger",
+     "bytes": 19777
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/03 - Moment 1 - Supper.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/03 - Moment 1 - Supper.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "Supper laid in a little parlour",
+     "bytes": 18813
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/04 - Moment 2 - Breeland.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/04 - Moment 2 - Breeland.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "A Bree-lander who eyes them as if he knows a secret",
+     "bytes": 19556
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/05 - Moment 3 - Underhil.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/05 - Moment 3 - Underhil.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "The Underhills who greet Frodo as a cousin",
+     "bytes": 19020
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/06 - Moment 4 - stranger.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/06 - Moment 4 - stranger.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "A stranger's whisper that Frodo must act quickly",
+     "bytes": 19825
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/07 - Moment 5 - landlord.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/07 - Moment 5 - landlord.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "The landlord's invitation to join the company",
+     "bytes": 19381
+    },
+    {
+     "path": "Week 4/Lesson 1/Welcome Danger/08 - Moment 6 - gatekeep.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1/Welcome Danger/08 - Moment 6 - gatekeep.jpg",
+     "activity": "Welcome and Danger in One Room",
+     "label": "The gatekeeper's questions after dark",
+     "bytes": 19105
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-strider.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Strider",
+   "folder": "Week 4/Lesson 2",
+   "combined": {
+    "path": "Week 4/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 29980
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2/First Looks/01 - Sign - What the first look.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/01 - Sign - What the first look.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "What the first look",
+     "bytes": 19948
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/02 - Sign - What deeds.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/02 - Sign - What deeds.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "What deeds",
+     "bytes": 19500
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/03 - Moment 1 - innkeepe.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/03 - Moment 1 - innkeepe.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "The innkeeper's advice against trusting a Ranger",
+     "bytes": 18667
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/04 - Moment 2 - Strider.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/04 - Moment 2 - Strider.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "Strider leaving the Road and guiding them by hidden ways",
+     "bytes": 19069
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/05 - Moment 3 - Bill.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/05 - Moment 3 - Bill.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "Bill Ferny's sneer and bad name for Strider",
+     "bytes": 19159
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/06 - Moment 4 - Strider.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/06 - Moment 4 - Strider.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "Strider finding healing leaves in the dark for the wound",
+     "bytes": 18304
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/07 - Moment 5 - bony.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/07 - Moment 5 - bony.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "A bony, underfed old pony",
+     "bytes": 18546
+    },
+    {
+     "path": "Week 4/Lesson 2/First Looks/08 - Moment 6 - rider.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2/First Looks/08 - Moment 6 - rider.jpg",
+     "activity": "First Looks and What Came to Light",
+     "label": "A rider sent from Rivendell to find them",
+     "bytes": 17600
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-a-seat-at-the-table.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "A Seat at the Table",
+   "folder": "Week 4/Lesson 4",
+   "combined": {
+    "path": "Week 4/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 31995
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/01 - Sign - The kitchen door.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/01 - Sign - The kitchen door.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The kitchen door",
+     "bytes": 20553
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/02 - Moment 1 - kitchen.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/02 - Moment 1 - kitchen.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The speaker says that “they” send him to the kitchen. What does the word “send” show about who decides where he eats?",
+     "bytes": 21293
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/03 - Sign - The kitchen table.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/03 - Sign - The kitchen table.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The kitchen table",
+     "bytes": 19929
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/04 - Moment 2 - kitchen.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/04 - Moment 2 - kitchen.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "In the kitchen the speaker laughs, eats well and grows strong. What does this show about how he faces being sent there?",
+     "bytes": 20358
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/05 - Sign - The swinging door.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/05 - Sign - The swinging door.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The swinging door",
+     "bytes": 19817
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/06 - Moment 3 - swinging.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/06 - Moment 3 - swinging.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The poem moves from what is done to the speaker now to the word “Tomorrow.” What changes at this point?",
+     "bytes": 21005
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/07 - Sign - The dining table.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/07 - Sign - The dining table.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The dining table",
+     "bytes": 19567
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/08 - Moment 4 - dining.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/08 - Moment 4 - dining.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "What does the word “dare” show about the people at the dining table?",
+     "bytes": 19608
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/09 - Sign - The window onto the street.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/09 - Sign - The window onto the street.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The window onto the street",
+     "bytes": 19833
+    },
+    {
+     "path": "Week 4/Lesson 4/kitchen dining/10 - Moment 5 - window.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4/kitchen dining/10 - Moment 5 - window.jpg",
+     "activity": "A kitchen and a dining room, drawn",
+     "label": "The poem begins with “I, too, sing America” and ends with “I, too, am America.” What changes in the last line?",
+     "bytes": 20163
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-many-meetings.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Many Meetings",
+   "folder": "Week 5/Lesson 1",
+   "combined": {
+    "path": "Week 5/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 32892
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1/House Gives/01 - Sign - Rest and healing.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/01 - Sign - Rest and healing.jpg",
+     "activity": "What the House Gives",
+     "label": "Rest and healing",
+     "bytes": 18826
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/02 - Sign - Company and news.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/02 - Sign - Company and news.jpg",
+     "activity": "What the House Gives",
+     "label": "Company and news",
+     "bytes": 19560
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/03 - Moment 1 - Elrond.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/03 - Moment 1 - Elrond.jpg",
+     "activity": "What the House Gives",
+     "label": "Elrond has cared for Frodo for days and nights",
+     "bytes": 17521
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/04 - Moment 2 - Glin.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/04 - Moment 2 - Glin.jpg",
+     "activity": "What the House Gives",
+     "label": "Glóin at the feast, with news of the Dwarves",
+     "bytes": 18376
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/05 - Moment 3 - Elrond.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/05 - Moment 3 - Elrond.jpg",
+     "activity": "What the House Gives",
+     "label": "Elrond removes a splinter from the wound",
+     "bytes": 18571
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/06 - Moment 4 - Bilbos.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/06 - Moment 4 - Bilbos.jpg",
+     "activity": "What the House Gives",
+     "label": "Bilbo's questions about home in the Shire",
+     "bytes": 19436
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/07 - Moment 5 - Orders.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/07 - Moment 5 - Orders.jpg",
+     "activity": "What the House Gives",
+     "label": "Orders not to talk or worry for the day",
+     "bytes": 17907
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/08 - Moment 6 - Frodos.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/08 - Moment 6 - Frodos.jpg",
+     "activity": "What the House Gives",
+     "label": "Frodo's friends waiting for him on the porch",
+     "bytes": 18218
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/09 - Moment 7 - Hall.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/09 - Moment 7 - Hall.jpg",
+     "activity": "What the House Gives",
+     "label": "The Hall of Fire, a quiet room for thinking",
+     "bytes": 19014
+    },
+    {
+     "path": "Week 5/Lesson 1/House Gives/10 - Moment 8 - Strider.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1/House Gives/10 - Moment 8 - Strider.jpg",
+     "activity": "What the House Gives",
+     "label": "Strider hears tidings from Elladan and Elrohir",
+     "bytes": 17892
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-council.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Council",
+   "folder": "Week 5/Lesson 2",
+   "combined": {
+    "path": "Week 5/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 35246
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2/Seats/01 - Sign - Elrond.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/01 - Sign - Elrond.jpg",
+     "activity": "The Seats",
+     "label": "Elrond",
+     "bytes": 16672
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/02 - Sign - Frodo.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/02 - Sign - Frodo.jpg",
+     "activity": "The Seats",
+     "label": "Frodo",
+     "bytes": 16671
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/03 - Sign - Erestor.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/03 - Sign - Erestor.jpg",
+     "activity": "The Seats",
+     "label": "Erestor",
+     "bytes": 16315
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/04 - Sign - Bilbo.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/04 - Sign - Bilbo.jpg",
+     "activity": "The Seats",
+     "label": "Bilbo",
+     "bytes": 16821
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/05 - Sign - Glin.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/05 - Sign - Glin.jpg",
+     "activity": "The Seats",
+     "label": "Glóin",
+     "bytes": 16688
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/06 - Sign - Gandalf.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/06 - Sign - Gandalf.jpg",
+     "activity": "The Seats",
+     "label": "Gandalf",
+     "bytes": 17205
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/07 - Sign - Boromir.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/07 - Sign - Boromir.jpg",
+     "activity": "The Seats",
+     "label": "Boromir",
+     "bytes": 17188
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/08 - Sign - Off the table.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/08 - Sign - Off the table.jpg",
+     "activity": "The Seats",
+     "label": "Off the table",
+     "bytes": 17128
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/09 - Moment 1 - Asks why.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/09 - Moment 1 - Asks why.jpg",
+     "activity": "The Seats",
+     "label": "Asks why the Ring should not be used as a weapon",
+     "bytes": 19071
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/10 - Moment 2 - Asks if.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/10 - Moment 2 - Asks if.jpg",
+     "activity": "The Seats",
+     "label": "Asks if Bombadil could keep the Ring where it does no harm",
+     "bytes": 19872
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/11 - Moment 3 - Says.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/11 - Moment 3 - Says.jpg",
+     "activity": "The Seats",
+     "label": "Says other rings might help, and all strengths should be joined",
+     "bytes": 20109
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/12 - Moment 4 - Says.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/12 - Moment 4 - Says.jpg",
+     "activity": "The Seats",
+     "label": "Says the Ring must go into the Fire",
+     "bytes": 18770
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/13 - Moment 5 - Says.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/13 - Moment 5 - Says.jpg",
+     "activity": "The Seats",
+     "label": "Says folly may be a cloak that puts the Enemy out of reckoning",
+     "bytes": 19745
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/14 - Moment 6 - Offers.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/14 - Moment 6 - Offers.jpg",
+     "activity": "The Seats",
+     "label": "Offers to finish the affair, and is told his part is over",
+     "bytes": 18360
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/15 - Moment 7 - Says.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/15 - Moment 7 - Says.jpg",
+     "activity": "The Seats",
+     "label": "Says he will carry the Ring, without knowing the road",
+     "bytes": 19268
+    },
+    {
+     "path": "Week 5/Lesson 2/Seats/16 - Moment 8 - Asks.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2/Seats/16 - Moment 8 - Asks.jpg",
+     "activity": "The Seats",
+     "label": "Asks for an army to retake Moria",
+     "bytes": 18865
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-one-who-offers.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "The One Who Offers",
+   "folder": "Week 5/Lesson 4",
+   "combined": {
+    "path": "Week 5/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 31622
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4/Clock Room/01 - Sign - The doors.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/01 - Sign - The doors.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "The doors",
+     "bytes": 18211
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/02 - Moment 1 - doors.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/02 - Moment 1 - doors.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "How does Elrond say the people at the Council came to be there?",
+     "bytes": 20133
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/03 - Sign - The long table.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/03 - Sign - The long table.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "The long table",
+     "bytes": 18632
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/04 - Moment 2 - long.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/04 - Moment 2 - long.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "In Boromir’s dream, what is he told to seek, and where?",
+     "bytes": 19676
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/05 - Sign - The tall window.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/05 - Sign - The tall window.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "The tall window",
+     "bytes": 18662
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/06 - Moment 3 - tall.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/06 - Moment 3 - tall.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "Elrond tells of the fight at Orodruin as one who was present. What does that tell the Council about his story?",
+     "bytes": 19643
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/07 - Sign - The fireplace.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/07 - Sign - The fireplace.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "The fireplace",
+     "bytes": 18572
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/08 - Moment 4 - fireplac.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/08 - Moment 4 - fireplac.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "What does Aragorn say the Rangers get in return for guarding simple people?",
+     "bytes": 19286
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/09 - Sign - The far doors.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/09 - Sign - The far doors.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "The far doors",
+     "bytes": 18658
+    },
+    {
+     "path": "Week 5/Lesson 4/Clock Room/10 - Moment 5 - far.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4/Clock Room/10 - Moment 5 - far.jpg",
+     "activity": "The Clock Room, drawn",
+     "label": "What does Elrond say to Sam when Sam jumps up from his corner?",
+     "bytes": 19676
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-ring-goes-south.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Ring Goes South",
+   "folder": "Week 6/Lesson 1",
+   "combined": {
+    "path": "Week 6/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 35783
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1/Goes Why/01 - Sign - Carrying the task.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/01 - Sign - Carrying the task.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Carrying the task",
+     "bytes": 19687
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/02 - Sign - Speaking for a people.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/02 - Sign - Speaking for a people.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Speaking for a people",
+     "bytes": 19033
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/03 - Sign - Goes for his own reasons.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/03 - Sign - Goes for his own reasons.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Goes for his own reasons",
+     "bytes": 18583
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/04 - Sign - Not in the Company.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/04 - Sign - Not in the Company.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Not in the Company",
+     "bytes": 19473
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/05 - Moment 1 - Says.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/05 - Moment 1 - Says.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Says he still holds to his word to bear the Ring",
+     "bytes": 18505
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/06 - Moment 2 - given.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/06 - Moment 2 - given.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Is given a heavy charge, perhaps the last of his labours",
+     "bytes": 19368
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/07 - Moment 3 - go Frodo.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/07 - Moment 3 - go Frodo.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Is to go with Frodo as his faithful servant",
+     "bytes": 18748
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/08 - Moment 4 - named.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/08 - Moment 4 - named.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Is named to speak for the Elves",
+     "bytes": 19445
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/09 - Moment 5 - named.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/09 - Moment 5 - named.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Is named to speak for the Dwarves",
+     "bytes": 19953
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/10 - Moment 6 - named.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/10 - Moment 6 - named.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Is named to speak for Men, because Isildur's Ring is his close concern",
+     "bytes": 20181
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/11 - Moment 7 - Joins.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/11 - Moment 7 - Joins.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Joins because his road lies with the Company's for many miles",
+     "bytes": 20244
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/12 - Moment 8 - Goes.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/12 - Moment 8 - Goes.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Goes because he will follow whether he is allowed or not",
+     "bytes": 18821
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/13 - Moment 9 - Glorfind.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/13 - Moment 9 - Glorfind.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Glorfindel is chosen to go, as an Elf-lord of Elrond's house",
+     "bytes": 18831
+    },
+    {
+     "path": "Week 6/Lesson 1/Goes Why/14 - Moment 10 - Elronds.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1/Goes Why/14 - Moment 10 - Elronds.jpg",
+     "activity": "Who Goes, and Why",
+     "label": "Elrond's sons walk with the Company as its guides",
+     "bytes": 19535
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-a-journey-in-the-dark.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "A Journey in the Dark",
+   "folder": "Week 6/Lesson 2",
+   "combined": {
+    "path": "Week 6/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 37716
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2/Choices Way/01 - Sign - Chooses the way.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/01 - Sign - Chooses the way.jpg",
+     "activity": "Choices on the Way",
+     "label": "Chooses the way",
+     "bytes": 19673
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/02 - Sign - Doubts.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/02 - Sign - Doubts.jpg",
+     "activity": "Choices on the Way",
+     "label": "Doubts",
+     "bytes": 20033
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/03 - Sign - Pays the cost.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/03 - Sign - Pays the cost.jpg",
+     "activity": "Choices on the Way",
+     "label": "Pays the cost",
+     "bytes": 20233
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/04 - Sign - Not in these chapters.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/04 - Sign - Not in these chapters.jpg",
+     "activity": "Choices on the Way",
+     "label": "Not in these chapters",
+     "bytes": 19986
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/05 - Moment 1 - Gandalf.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/05 - Moment 1 - Gandalf.jpg",
+     "activity": "Choices on the Way",
+     "label": "Gandalf proposes the road under the mountain",
+     "bytes": 19370
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/06 - Moment 2 - Gandalf.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/06 - Moment 2 - Gandalf.jpg",
+     "activity": "Choices on the Way",
+     "label": "Gandalf picks the right-hand passage at the three-way arch",
+     "bytes": 19638
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/07 - Moment 3 - Aragorn.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/07 - Moment 3 - Aragorn.jpg",
+     "activity": "Choices on the Way",
+     "label": "Aragorn takes the lead after the Bridge breaks",
+     "bytes": 19790
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/08 - Moment 4 - Boromir.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/08 - Moment 4 - Boromir.jpg",
+     "activity": "Choices on the Way",
+     "label": "Boromir objects, and wants the Company to vote",
+     "bytes": 21319
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/09 - Moment 5 - Aragorn.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/09 - Moment 5 - Aragorn.jpg",
+     "activity": "Choices on the Way",
+     "label": "Aragorn follows, but warns Gandalf to beware",
+     "bytes": 19871
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/10 - Moment 6 - Frodo.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/10 - Moment 6 - Frodo.jpg",
+     "activity": "Choices on the Way",
+     "label": "Frodo asks for no vote until morning",
+     "bytes": 19631
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/11 - Moment 7 - Sam.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/11 - Moment 7 - Sam.jpg",
+     "activity": "Choices on the Way",
+     "label": "Sam loses Bill the pony",
+     "bytes": 19749
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/12 - Moment 8 - Frodo.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/12 - Moment 8 - Frodo.jpg",
+     "activity": "Choices on the Way",
+     "label": "Frodo is struck by a spear inside the Chamber of Mazarbul",
+     "bytes": 20744
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/13 - Moment 9 - Gandalf.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/13 - Moment 9 - Gandalf.jpg",
+     "activity": "Choices on the Way",
+     "label": "Gandalf falls from the Bridge",
+     "bytes": 20151
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/14 - Moment 10 - Legolas.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/14 - Moment 10 - Legolas.jpg",
+     "activity": "Choices on the Way",
+     "label": "Legolas leads the Company through the dark",
+     "bytes": 19747
+    },
+    {
+     "path": "Week 6/Lesson 2/Choices Way/15 - Moment 11 - Company.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2/Choices Way/15 - Moment 11 - Company.jpg",
+     "activity": "Choices on the Way",
+     "label": "The Company votes, and Boromir wins",
+     "bytes": 20153
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-bridge.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Bridge",
+   "folder": "Week 6/Lesson 4",
+   "combined": {
+    "path": "Week 6/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 43617
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4/Documented/01 - Sign - Documented.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/01 - Sign - Documented.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Documented",
+     "bytes": 18990
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/02 - Sign - Inferred.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/02 - Sign - Inferred.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Inferred",
+     "bytes": 17863
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/03 - Sign - Invented.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/03 - Sign - Invented.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Invented",
+     "bytes": 18162
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/04 - Moment 1 - Tolkien.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/04 - Moment 1 - Tolkien.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Tolkien was sent to France in June 1916, for the start of the Somme offensive.",
+     "bytes": 20534
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/05 - Moment 2 - Because.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/05 - Moment 2 - Because.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Because he qualified as a signalling officer, he probably knew how messages were sent by flag and by field telephone.",
+     "bytes": 20059
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/06 - Moment 3 - Tolkien.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/06 - Moment 3 - Tolkien.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Tolkien taught the men of his signals post to send messages by whistling.",
+     "bytes": 19417
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/07 - Moment 4 - Tolkien.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/07 - Moment 4 - Tolkien.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Tolkien had trench fever in October 1916 and was sent home in November.",
+     "bytes": 19860
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/08 - Moment 5 - Tolkien.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/08 - Moment 5 - Tolkien.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Tolkien began writing The Lord of the Rings in a signals dugout in 1916.",
+     "bytes": 19555
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/09 - Moment 6 - two.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/09 - Moment 6 - two.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "With two of his three school friends from the T.C.B.S. group dead by the end of 1916, he probably felt the loss that year.",
+     "bytes": 21086
+    },
+    {
+     "path": "Week 6/Lesson 4/Documented/10 - Moment 7 - Rob.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/Documented/10 - Moment 7 - Rob.jpg",
+     "activity": "Documented, inferred or invented",
+     "label": "Rob Gilson, one of Tolkien’s school friends, was killed on the first day of the Somme.",
+     "bytes": 19995
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/01 - Sign - The steps down.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/01 - Sign - The steps down.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "The steps down",
+     "bytes": 18346
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/02 - Moment 1 - steps.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/02 - Moment 1 - steps.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "How many steps do the Company count on the stairway behind the doors?",
+     "bytes": 19984
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/03 - Sign - The switchboard.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/03 - Sign - The switchboard.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "The switchboard",
+     "bytes": 19385
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/04 - Moment 2 - switchbo.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/04 - Moment 2 - switchbo.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "What does Elrond say about the messages he will send?",
+     "bytes": 19659
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/05 - Sign - The field telephone.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/05 - Sign - The field telephone.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "The field telephone",
+     "bytes": 18351
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/06 - Moment 3 - field.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/06 - Moment 3 - field.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "After Pippin lets his stone fall down the shaft, what does the Company hear?",
+     "bytes": 19658
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/07 - Sign - The cable drums.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/07 - Sign - The cable drums.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "The cable drums",
+     "bytes": 20230
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/08 - Moment 4 - cable.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/08 - Moment 4 - cable.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "Why does Gandalf say a Dwarf will be a help in the old halls under the mountain?",
+     "bytes": 20343
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/09 - Sign - The message pad.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/09 - Sign - The message pad.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "The message pad",
+     "bytes": 19251
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/10 - Moment 5 - message.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/10 - Moment 5 - message.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "When the drums start in the chamber, what does Gandalf want done with the east door?",
+     "bytes": 20204
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/11 - Sign - The entrance.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/11 - Sign - The entrance.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "The entrance",
+     "bytes": 19063
+    },
+    {
+     "path": "Week 6/Lesson 4/signals dugout/12 - Moment 6 - entrance.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4/signals dugout/12 - Moment 6 - entrance.jpg",
+     "activity": "A signals dugout, drawn",
+     "label": "After they left the pass, why had Gandalf led the Company south and not back to where they started?",
+     "bytes": 20795
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-lothlorien.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Lothlórien",
+   "folder": "Week 7/Lesson 1",
+   "combined": {
+    "path": "Week 7/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 39467
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/01 - Sign - The dale.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/01 - Sign - The dale.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The dale",
+     "bytes": 17984
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/02 - Sign - The dell.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/02 - Sign - The dell.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The dell",
+     "bytes": 17539
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/03 - Sign - The tree.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/03 - Sign - The tree.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The tree",
+     "bytes": 17135
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/04 - Sign - The first day.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/04 - Sign - The first day.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The first day",
+     "bytes": 18421
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/05 - Sign - The second day.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/05 - Sign - The second day.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The second day",
+     "bytes": 18698
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/06 - Sign - Not in this chapter.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/06 - Sign - Not in this chapter.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Not in this chapter",
+     "bytes": 17915
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/07 - Moment 1 - Aragorn.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/07 - Moment 1 - Aragorn.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Aragorn tells the Company to stop weeping and get on with the road",
+     "bytes": 18708
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/08 - Moment 2 - Gimli.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/08 - Moment 2 - Gimli.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Gimli stoops over a dark lake beside a broken column",
+     "bytes": 19699
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/09 - Moment 3 - Aragorn.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/09 - Moment 3 - Aragorn.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Aragorn tends Sam's cut, and finds the silver coat under Frodo's jacket",
+     "bytes": 20810
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/10 - Moment 4 - Legolas.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/10 - Moment 4 - Legolas.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Legolas sings of a lost Elf-maiden, then breaks off",
+     "bytes": 18920
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/11 - Moment 5 - voice.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/11 - Moment 5 - voice.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "A voice in the tree-shadows gives Legolas a sharp order, and he drops to the ground",
+     "bytes": 19158
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/12 - Moment 6 - Frodo.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/12 - Moment 6 - Frodo.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Frodo wakes and hears many feet pass below the platform",
+     "bytes": 19203
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/13 - Moment 7 - Haldir.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/13 - Moment 7 - Haldir.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Haldir stretches ropes over a swift river, and the Company crosses on them",
+     "bytes": 19707
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/14 - Moment 8 - Company.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/14 - Moment 8 - Company.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The Company sleeps on the ground, since with their eyes bound they cannot climb",
+     "bytes": 19959
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/15 - Moment 9 - Word.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/15 - Moment 9 - Word.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Word comes that every one of the Company may take off the blindfold",
+     "bytes": 20591
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/16 - Moment 10 - Company.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/16 - Moment 10 - Company.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The Company climbs a green mound ringed by two circles of trees",
+     "bytes": 19566
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/17 - Moment 11 - Legolas.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/17 - Moment 11 - Legolas.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "Legolas sings the song of the lost maiden to its last verse",
+     "bytes": 17913
+    },
+    {
+     "path": "Week 7/Lesson 1/Dale Mound/18 - Moment 12 - Company.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1/Dale Mound/18 - Moment 12 - Company.jpg",
+     "activity": "From the Dale to the Mound",
+     "label": "The Company reaches the Elves' city and meets the Lord and Lady",
+     "bytes": 19070
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-mirror-of-galadriel.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Mirror of Galadriel",
+   "folder": "Week 7/Lesson 2",
+   "combined": {
+    "path": "Week 7/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 40374
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2/Shown/01 - Sign - Sam.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/01 - Sign - Sam.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Sam",
+     "bytes": 18366
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/02 - Sign - Frodo.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/02 - Sign - Frodo.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Frodo",
+     "bytes": 17903
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/03 - Sign - Boromir.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/03 - Sign - Boromir.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Boromir",
+     "bytes": 18785
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/04 - Sign - The Lady.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/04 - Sign - The Lady.jpg",
+     "activity": "Who Is Shown What",
+     "label": "The Lady",
+     "bytes": 18530
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/05 - Sign - Gimli.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/05 - Sign - Gimli.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Gimli",
+     "bytes": 18371
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/06 - Sign - Not in this chapter.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/06 - Sign - Not in this chapter.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Not in this chapter",
+     "bytes": 18197
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/07 - Moment 1 - Feels if.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/07 - Moment 1 - Feels if.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Feels as if asked what he would do with a chance to fly home to a garden",
+     "bytes": 19221
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/08 - Moment 2 - Looks.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/08 - Moment 2 - Looks.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Looks in the Mirror and sees trees cut down and a red-brick building where the mill stood",
+     "bytes": 19729
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/09 - Moment 3 - Keeps.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/09 - Moment 3 - Keeps.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Keeps what came into his mind to himself, though Boromir presses him",
+     "bytes": 19370
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/10 - Moment 4 - Looks.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/10 - Moment 4 - Looks.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Looks in the Mirror and sees a single Eye grow until it nearly fills the water",
+     "bytes": 18955
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/11 - Moment 5 - Says.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/11 - Moment 5 - Says.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Says he will give the Lady the One Ring if she asks for it",
+     "bytes": 19402
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/12 - Moment 6 - Says.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/12 - Moment 6 - Says.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Says the Lady may have been testing them or tempting them, and does not say what she offered him",
+     "bytes": 19891
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/13 - Moment 7 - Presses.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/13 - Moment 7 - Presses.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Presses Frodo with questions, and says he does not trust the Lady’s purposes",
+     "bytes": 19491
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/14 - Moment 8 - Warns.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/14 - Moment 8 - Warns.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Warns that the Mirror is a dangerous guide of deeds, since not all it shows has come to pass",
+     "bytes": 19466
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/15 - Moment 9 - Says has.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/15 - Moment 9 - Says has.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Says she has desired the Ring, does not take it, and says she has passed the test",
+     "bytes": 19039
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/16 - Moment 10 - Feels.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/16 - Moment 10 - Feels.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Feels that his choice would stay secret, known only to himself",
+     "bytes": 19632
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/17 - Moment 11 - Bows.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/17 - Moment 11 - Bows.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Bows, and puts the Lady above any gem in the ground",
+     "bytes": 19886
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/18 - Moment 12 - Merry.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/18 - Moment 12 - Merry.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Merry looks in the Mirror and sees the hills of the Shire",
+     "bytes": 18773
+    },
+    {
+     "path": "Week 7/Lesson 2/Shown/19 - Moment 13 - Aragorn.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2/Shown/19 - Moment 13 - Aragorn.jpg",
+     "activity": "Who Is Shown What",
+     "label": "Aragorn tells the others what he felt when the Lady looked at him",
+     "bytes": 19146
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-what-makes-a-hero.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "What Makes a Hero?",
+   "folder": "Week 7/Lesson 4",
+   "combined": {
+    "path": "Week 7/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 32634
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/01 - Sign - The wall of shadows.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/01 - Sign - The wall of shadows.jpg",
+     "activity": "Plato's Cave",
+     "label": "The wall of shadows",
+     "bytes": 19353
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/02 - Moment 1 - wall.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/02 - Moment 1 - wall.jpg",
+     "activity": "Plato's Cave",
+     "label": "The prisoners take the shadows for everything there is. In Chapter 6, Boromir warns that few come out of the Golden Wood. What does his warning rest on?",
+     "bytes": 22127
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/03 - Sign - The prisoners' bench.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/03 - Sign - The prisoners' bench.jpg",
+     "activity": "Plato's Cave",
+     "label": "The prisoners' bench",
+     "bytes": 19603
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/04 - Moment 2 - prisoner.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/04 - Moment 2 - prisoner.jpg",
+     "activity": "Plato's Cave",
+     "label": "The prisoners have never turned their heads. In Chapter 6, Merry tells Haldir he has never left the Shire before. What does he say about how he would have felt if he had known what the wider world was like?",
+     "bytes": 21506
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/05 - Sign - The low wall and the fire.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/05 - Sign - The low wall and the fire.jpg",
+     "activity": "Plato's Cave",
+     "label": "The low wall and the fire",
+     "bytes": 19372
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/06 - Moment 3 - low wall.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/06 - Moment 3 - low wall.jpg",
+     "activity": "Plato's Cave",
+     "label": "Behind the prisoners, people carry things along the wall and the prisoners never see them. In Chapter 6, who does work for the Company that the Company never sees?",
+     "bytes": 21654
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/07 - Sign - The mouth and the sun.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/07 - Sign - The mouth and the sun.jpg",
+     "activity": "Plato's Cave",
+     "label": "The mouth and the sun",
+     "bytes": 20230
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/08 - Moment 4 - mouth.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/08 - Moment 4 - mouth.jpg",
+     "activity": "Plato's Cave",
+     "label": "The freed man sees the sun itself, and the shadows look different after it. On the mound in Chapter 6, what does Haldir say can be seen from the high place?",
+     "bytes": 21233
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/09 - Sign - The way back down.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/09 - Sign - The way back down.jpg",
+     "activity": "Plato's Cave",
+     "label": "The way back down",
+     "bytes": 20417
+    },
+    {
+     "path": "Week 7/Lesson 4/Platos Cave/10 - Moment 5 - way back.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4/Platos Cave/10 - Moment 5 - way back.jpg",
+     "activity": "Plato's Cave",
+     "label": "The man who comes back down is laughed at by those who stayed in the dark. In Chapter 7 Sam loves the Golden Wood, yet he says it is time to go on. What reason does he give?",
+     "bytes": 22153
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-the-gifts-and-the-river.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "The Gifts and the River",
+   "folder": "Week 8/Lesson 1",
+   "combined": {
+    "path": "Week 8/Lesson 1/Lesson 1 - all cards.pdf",
+    "bytes": 37644
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1/Given/01 - Sign - Aragorn.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/01 - Sign - Aragorn.jpg",
+     "activity": "Who Is Given What",
+     "label": "Aragorn",
+     "bytes": 18504
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/02 - Sign - Boromir.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/02 - Sign - Boromir.jpg",
+     "activity": "Who Is Given What",
+     "label": "Boromir",
+     "bytes": 19365
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/03 - Sign - Merry, Pippin.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/03 - Sign - Merry, Pippin.jpg",
+     "activity": "Who Is Given What",
+     "label": "Merry, Pippin",
+     "bytes": 19684
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/04 - Sign - Legolas.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/04 - Sign - Legolas.jpg",
+     "activity": "Who Is Given What",
+     "label": "Legolas",
+     "bytes": 18718
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/05 - Sign - Sam.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/05 - Sign - Sam.jpg",
+     "activity": "Who Is Given What",
+     "label": "Sam",
+     "bytes": 18962
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/06 - Sign - Gimli.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/06 - Sign - Gimli.jpg",
+     "activity": "Who Is Given What",
+     "label": "Gimli",
+     "bytes": 18965
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/07 - Sign - Frodo.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/07 - Sign - Frodo.jpg",
+     "activity": "Who Is Given What",
+     "label": "Frodo",
+     "bytes": 18501
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/08 - Sign - Not given in this chapter.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/08 - Sign - Not given in this chapter.jpg",
+     "activity": "Who Is Given What",
+     "label": "Not given in this chapter",
+     "bytes": 18799
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/09 - Moment 1 - sheath.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/09 - Moment 1 - sheath.jpg",
+     "activity": "Who Is Given What",
+     "label": "A sheath shaped for his own sword, and a green stone in a silver brooch",
+     "bytes": 18574
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/10 - Moment 2 - belt.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/10 - Moment 2 - belt.jpg",
+     "activity": "Who Is Given What",
+     "label": "A belt of gold",
+     "bytes": 18156
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/11 - Moment 3 - pair.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/11 - Moment 3 - pair.jpg",
+     "activity": "Who Is Given What",
+     "label": "A pair of small silver belts, fastened with golden flowers",
+     "bytes": 19015
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/12 - Moment 4 - longer.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/12 - Moment 4 - longer.jpg",
+     "activity": "Who Is Given What",
+     "label": "A longer, stouter bow, with a quiver of arrows",
+     "bytes": 19013
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/13 - Moment 5 - small.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/13 - Moment 5 - small.jpg",
+     "activity": "Who Is Given What",
+     "label": "A small grey wooden box, plain, with earth inside",
+     "bytes": 19811
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/14 - Moment 6 - Three.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/14 - Moment 6 - Three.jpg",
+     "activity": "Who Is Given What",
+     "label": "Three golden hairs from her head",
+     "bytes": 17970
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/15 - Moment 7 - small.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/15 - Moment 7 - small.jpg",
+     "activity": "Who Is Given What",
+     "label": "A small crystal phial that holds a light",
+     "bytes": 18923
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/16 - Moment 8 - new.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/16 - Moment 8 - new.jpg",
+     "activity": "Who Is Given What",
+     "label": "A new sword for Frodo",
+     "bytes": 17959
+    },
+    {
+     "path": "Week 8/Lesson 1/Given/17 - Moment 9 - harp.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1/Given/17 - Moment 9 - harp.jpg",
+     "activity": "Who Is Given What",
+     "label": "A harp for Legolas",
+     "bytes": 17723
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-boromir.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Boromir",
+   "folder": "Week 8/Lesson 2",
+   "combined": {
+    "path": "Week 8/Lesson 2/Lesson 2 - all cards.pdf",
+    "bytes": 41266
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/01 - Sign - Kind words.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/01 - Sign - Kind words.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Kind words",
+     "bytes": 19271
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/02 - Sign - The Ring.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/02 - Sign - The Ring.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "The Ring",
+     "bytes": 18509
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/03 - Sign - His plan.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/03 - Sign - His plan.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "His plan",
+     "bytes": 18975
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/04 - Sign - The asking.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/04 - Sign - The asking.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "The asking",
+     "bytes": 19417
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/05 - Sign - The break.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/05 - Sign - The break.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "The break",
+     "bytes": 19767
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/06 - Sign - Not in this chapter.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/06 - Sign - Not in this chapter.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Not in this chapter",
+     "bytes": 19558
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/07 - Moment 1 - Says.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/07 - Moment 1 - Says.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Says he feared for Frodo alone on the hill, and smiles",
+     "bytes": 18552
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/08 - Moment 2 - Says.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/08 - Moment 2 - Says.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Says a crowd only debates, but two together might find wisdom",
+     "bytes": 19795
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/09 - Moment 3 - Calls.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/09 - Moment 3 - Calls.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Calls the Ring a small thing for so much fear, and asks to see it",
+     "bytes": 19575
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/10 - Moment 4 - Says.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/10 - Moment 4 - Says.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Says he does not mind that it stays hidden, but asks to speak of it",
+     "bytes": 19722
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/11 - Moment 5 - Says.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/11 - Moment 5 - Says.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Says his city has stood firm, and wants only strength to defend itself",
+     "bytes": 19278
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/12 - Moment 6 - Says mad.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/12 - Moment 6 - Says mad.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Says it is mad to leave the Enemy's own power unused against him",
+     "bytes": 19511
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/13 - Moment 7 - Calls.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/13 - Moment 7 - Calls.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Calls the plan to send a halfling into Mordor folly, and pictures a great leader",
+     "bytes": 19384
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/14 - Moment 8 - Urges.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/14 - Moment 8 - Urges.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Urges Frodo to go with him to his city, with a trembling hand on his shoulder",
+     "bytes": 19957
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/15 - Moment 9 - Promises.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/15 - Moment 9 - Promises.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Promises he does not want to keep the Ring, and asks Frodo to lend it",
+     "bytes": 18792
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/16 - Moment 10 - Says.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/16 - Moment 10 - Says.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Says the Ring should have been his, and tells Frodo to give it over",
+     "bytes": 19762
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/17 - Moment 11 - Leaps.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/17 - Moment 11 - Leaps.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Leaps at Frodo, his face changed",
+     "bytes": 18181
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/18 - Moment 12 - Curses.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/18 - Moment 12 - Curses.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Curses, falls, weeps, and calls Frodo back",
+     "bytes": 19699
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/19 - Moment 13 - Takes.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/19 - Moment 13 - Takes.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Takes the Ring from Frodo by force",
+     "bytes": 19439
+    },
+    {
+     "path": "Week 8/Lesson 2/Boromir Says/20 - Moment 14 - Tells.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2/Boromir Says/20 - Moment 14 - Tells.jpg",
+     "activity": "What Boromir Says, Step by Step",
+     "label": "Tells the others every word he said to Frodo",
+     "bytes": 18242
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-the-breaking.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "The Breaking",
+   "folder": "Week 8/Lesson 4",
+   "combined": {
+    "path": "Week 8/Lesson 4/Lesson 4 - all cards.pdf",
+    "bytes": 33087
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 4/Thames landing/01 - Sign - The boathouse.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/01 - Sign - The boathouse.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "The boathouse",
+     "bytes": 19945
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/02 - Moment 1 - boathous.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/02 - Moment 1 - boathous.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "How is each of the Elvish cloaks fastened at the neck?",
+     "bytes": 18881
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/03 - Sign - The moored boat.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/03 - Sign - The moored boat.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "The moored boat",
+     "bytes": 20439
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/04 - Moment 2 - moored.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/04 - Moment 2 - moored.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "How many coils of rope do the Elves put in each of the boats?",
+     "bytes": 20479
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/05 - Sign - The oar rack.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/05 - Sign - The oar rack.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "The oar rack",
+     "bytes": 19513
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/06 - Moment 3 - oar rack.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/06 - Moment 3 - oar rack.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "On the eighth night, who keeps watch in the leading boat?",
+     "bytes": 18938
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/07 - Sign - The landing steps.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/07 - Sign - The landing steps.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "The landing steps",
+     "bytes": 19603
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/08 - Moment 4 - landing.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/08 - Moment 4 - landing.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "What grows round the grassy place where Frodo sits down, and what stands in the middle of it?",
+     "bytes": 20202
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/09 - Sign - The far bank.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/09 - Sign - The far bank.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "The far bank",
+     "bytes": 19568
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/10 - Moment 5 - far bank.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/10 - Moment 5 - far bank.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "What colour are the great swans that fly over the travellers?",
+     "bytes": 19627
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/11 - Sign - Where the river divides.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/11 - Sign - Where the river divides.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "Where the river divides",
+     "bytes": 19932
+    },
+    {
+     "path": "Week 8/Lesson 4/Thames landing/12 - Moment 6 - Where.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4/Thames landing/12 - Moment 6 - Where.jpg",
+     "activity": "A Thames landing stage, drawn",
+     "label": "Before Sam and Frodo set off together, what does Sam grab besides his pack?",
+     "bytes": 19411
+    }
+   ]
+  },
+  {
+   "page": "itw5-the-turn-of-the-quarter.html",
+   "week": 2,
+   "lesson": 5,
+   "title": "The Turn of the Quarter",
+   "folder": "Week 2/Lesson 5",
+   "combined": {
+    "path": "Week 2/Lesson 5/Lesson 5 - all cards.pdf",
+    "bytes": 785417
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 5/Choose Your/01 - Kurukshetra, Arjuna's India.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/01 - Kurukshetra, Arjuna's India.jpg",
+     "activity": "Choose Your World",
+     "label": "Kurukshetra, Arjuna's India",
+     "bytes": 110344
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/02 - The Buddha's India.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/02 - The Buddha's India.jpg",
+     "activity": "Choose Your World",
+     "label": "The Buddha's India",
+     "bytes": 60192
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/03 - Lu in the Spring and Autumn period.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/03 - Lu in the Spring and Autumn period.jpg",
+     "activity": "Choose Your World",
+     "label": "Lu in the Spring and Autumn period",
+     "bytes": 56284
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/04 - Athens of Socrates and Aristotle.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/04 - Athens of Socrates and Aristotle.jpg",
+     "activity": "Choose Your World",
+     "label": "Athens of Socrates and Aristotle",
+     "bytes": 77982
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/05 - Galilee and Judea.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/05 - Galilee and Judea.jpg",
+     "activity": "Choose Your World",
+     "label": "Galilee and Judea",
+     "bytes": 81098
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/06 - Rome and the Danube camps, 170s.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/06 - Rome and the Danube camps, 170s.jpg",
+     "activity": "Choose Your World",
+     "label": "Rome and the Danube camps, 170s",
+     "bytes": 139418
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/07 - Mecca and Medina.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/07 - Mecca and Medina.jpg",
+     "activity": "Choose Your World",
+     "label": "Mecca and Medina",
+     "bytes": 77269
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/08 - Geneva, Ingolstadt, and the Arctic, 1790s.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/08 - Geneva, Ingolstadt, and the Arctic, 1790s.jpg",
+     "activity": "Choose Your World",
+     "label": "Geneva, Ingolstadt, and the Arctic, 1790s",
+     "bytes": 79943
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/09 - Concord, 1841.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/09 - Concord, 1841.jpg",
+     "activity": "Choose Your World",
+     "label": "Concord, 1841",
+     "bytes": 173701
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/10 - Nietzsche's Europe, 1880s.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/10 - Nietzsche's Europe, 1880s.jpg",
+     "activity": "Choose Your World",
+     "label": "Nietzsche's Europe, 1880s",
+     "bytes": 96328
+    },
+    {
+     "path": "Week 2/Lesson 5/Choose Your/11 - Prague, 19121915.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5/Choose Your/11 - Prague, 19121915.jpg",
+     "activity": "Choose Your World",
+     "label": "Prague, 1912–1915",
+     "bytes": 55217
+    }
+   ]
+  }
+ ]
+}
